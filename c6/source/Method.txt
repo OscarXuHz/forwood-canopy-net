@@ -1,0 +1,20 @@
+Canopy Fusion C6
+Candidate for 29 December, pending independent review
+
+We used only the official FOR-wood v2 training data (Lundberg et al., Zenodo 24083541) for fitting. We used no external training set, pretrained network or leaderboard feedback. Deployment reads unlabelled point clouds. No per-tree identity selects the model or its parameters.
+
+Only Norwegian whorl positions change. We use the native M decision on a centimetre grid. Six regularized logistic models process three full point-cloud profiles and three pre-specified thinnings. Their within-family averages have weights 0.75 and 0.25. We average that estimate with the mean of three convolutional networks. The conditionally calibrated signal is inverted into an event intensity over 11-cell tolerance windows. Seven height scenarios and three count multipliers enter an expected-F1 calculation over a common phase. The unconstrained decoder is BD. Native M uses the same objective with a model-based recall target equal to the J estimate plus 0.015, capped at the maximum attainable value. It selects from BD, the J solution, the maximum-recall solution and 31 cost settings. The deployed positions come from the native decoder. The marginal whole-tree probability is retained for inspection.
+
+Finland inherits 0.375 L, 0.375 P and 0.25 Whorl1 with its previous decoder. Sweden inherits L and P in equal shares with its previous decoder. L averages six sequence detectors. P projects directional evidence back to the stem. Whorl1 models successive gap statistics. All stem heights and diameters retain the frozen 80% geometric and 20% stacked estimator. These inherited rows are byte-identical in C4 and C5.
+
+Development and selection
+
+The 33 Norwegian training trees form 16 groups in five outer blocks. Secondary calibration used group-held predictions. The four inner validation blocks per outer split excluded the outer block, their own validation block and each calibration example's block as required. We verified membership, label and point-cloud digests, native outputs and the score counts against the independent provenance audit. Coordinates use metres. We averaged tree F1 under one-to-one matching within 5 cm, ignoring predictions more than 5 cm above the highest reference. All compared controls used the same fold-trained regular comb. Estimated source Skill divides the advantage over the comb by one minus the comb score. We report the average over three sources.
+
+We knew previous aggregate scores before specifying this comparison. Only native M could replace C5. It needed at least 0.003 mean F1 gain, strict gains in at least three folds and eight groups, and a positive gain after dropping any single group. Reapplying the four criteria without each held-out group and pooling that group's selected predictions had to improve on C5. All 16 decisions selected M. All five analogous held-out block decisions also selected M. Recall and false positives were recorded separately without a veto.
+
+Mean Norwegian F1 rose from 0.434956 to 0.445098. All five folds and 11 groups improved. The least favorable single-group deletion left a gain of 0.007526. False positives fell from 3,219 to 3,117 and false negatives from 353 to 341. Estimated three-source Skill increased from 0.481621 to 0.486921. Pooled stem RMSE remains 9.452737 mm. An exploratory inner selection between M and BD chose BD in four folds and M in one. Its outer mean was 0.449191. This exploratory result was ineligible for deployment.
+
+The same development groups informed earlier choices. Holding a group out of the selection step does not remove it from every earlier fit used to score other groups. The central 95% interval of paired F1 differences across 20,000 fixed-prediction group resamples was -0.001791 to 0.020689. Repeated development and selection can inflate the estimates. There is no independent estimate on new sites.
+
+OpenAI Codex assisted implementation, analysis and verification. Earlier work included Gemini Neon on the original whorl networks and diagnostics, Gemini on literature review and Claude on planning and review. The historical source and prior attributions are included.

@@ -1,0 +1,9 @@
+Canopy Whorl v7
+
+We used only the official FOR-wood v2 dataset (Lundberg et al., Zenodo 24083541). The 189 training trees supplied the labels. The 64 unlabeled scans were used only for inference. No external training data or pretrained weights were used.
+
+For Sweden we removed the extra geometric peaks added after decoding. We kept the v6 probability ensemble. It gives half the weight to 15 radial-profile convolutional networks. Three other branches each take one sixth and average four seeds per branch. These branches use augmented height profiles, cylindrical images with branch attachment votes and six orthographic views. We smooth the combined curve, refine local maxima and apply a probability threshold of 0.45 and minimum separation of 0.12 m. We retain all Finnish and Norwegian whorl rows and all stem diameters from v6 exactly. The stem method combines circle and cylinder tracking, training-based calibration and robust fallbacks. Norwegian whorls use a regular training-fitted grid.
+
+We compared both decoders on identical frozen out-of-fold probabilities for the same 25 Swedish training trees. Each decoder selected its own threshold and separation on the designated inner validation group in each outer fold. Mean tree F1 changed from 0.731804 to 0.778370. We then fitted the deployment parameters to all 25 out-of-fold curves. We had seen related results on the same trees before this comparison. Prefix groups are proxies and the inner group also guided checkpoint selection. These results are exploratory. They do not establish performance on hidden data.
+
+OpenAI Codex assisted implementation, execution and validation. Gemini Neon contributed the original whorl network and diagnostics. Gemini assisted literature review and Claude helped plan and review experiments. See v6/Method.txt for the related studies, CPU software and earlier changes to the development criterion.

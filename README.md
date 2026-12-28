@@ -1,3 +1,11 @@
+# Canopy Net for FOR-wood v2
+
+Our entry for the FOR-wood whorl detection and stem estimation challenge. The current version is **Canopy Fusion C6**. See [c6/README.md](c6/README.md) for the source, the method and a one-command reproduction.
+
+Earlier versions stay in place for reference: v1 in the repository root, then [v2](v2), [v3](v3) and [v4](v4). The text below describes v1.
+
+---
+
 # FOR-wood v2 单树几何基线
 
 输入采用 Lundberg, P., Puliti, S., Pyörälä, J., de Paula Pires, R., Mukhopadhyay, R., Persson, H. J., Olofsson, K., Ideström, P., Cattaneo, N., Fischer, C. & Astrup, R. (2026). [FOR-wood, v2](https://doi.org/10.5281/zenodo.24083541). Zenodo. Zenodo 标注 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，包内 LICENSE.md、赛事 Terms 和 Dataset 标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，数据按后者从严处理。代码许可另行决定。代码读取原始压缩包并生成几何特征及预测，不分发原始数据。竞赛信息见 [SingleTree](https://singletree.eu/launching-the-singletree-benchmark-challenge-advancing-forest-sensing-and-algorithms/) 和 [Codabench 18295](https://www.codabench.org/competitions/18295/)。

@@ -1,0 +1,13 @@
+Canopy Fusion C3
+
+We used only the official FOR-wood v2 competition data from Lundberg et al. (Zenodo 24083541). All fitting used training trees. The 64 unlabeled scans were used for prediction or validation of the output format. No external training data or pretrained models were used.
+
+For Finland and Sweden we average two probability curves on a 1 cm grid from ground level to the highest return rounded up to the next centimetre. The target is at least one true whorl within 5 cm. One half comes from six equally weighted sequence detectors using bent stem tracking, axial and angular features, two independent initializations of both a profile model and a sector model, an augmented sector model and a multiscale recurrent network. Each averages five training fits. The other half comes from a residual sequence network trained on all Finnish and Swedish training trees. It measures how multiple directions and radial bands support a whorl by projecting inclined structures back to the stem surface. Secondary targets describe narrow peaks and the upper scoring range.
+
+We selected a decoder separately for each source and held-out group block. The inner alternatives were 40 suppression settings and an expected F1 decoder. Calibration for each inner validation block used predictions excluding the outer block, the validation block and each calibration sample's own block. The expected F1 decoder estimates an event density, integrates matching outcomes over a common phase and 21 height and count scenarios, and applies interval scheduling and local search. Equal averages across the five inner score panels chose this decoder for Finland and Sweden.
+
+We retained the prior Norwegian whorl predictions from a regularized radial return classifier and dynamic programming. A proposed Norwegian combination improved only seven of sixteen plots and missed the preset adoption criterion. All stem diameter predictions are unchanged. They blend two independently constructed tracking and taper pipelines at weights 0.8 and 0.2.
+
+In grouped development validation on 189 training trees, mean tree F1 changed from 0.81265 to 0.82725 in Finland and from 0.79865 to 0.81946 in Sweden. Norway remains at 0.43159. Pooled stem RMSE remains 9.453 mm. We repeatedly used the same groups in development. The Swedish group resampling interval for the gain includes zero. Deployment performance on unseen data is unknown.
+
+OpenAI Codex assisted design, programming and verification. Earlier work included Gemini Neon on the original whorl networks and diagnostics, Gemini on literature review and Claude on planning and review. The source archive includes earlier methods and attribution.

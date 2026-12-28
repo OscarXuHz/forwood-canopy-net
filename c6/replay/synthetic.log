@@ -1,0 +1,26 @@
+test_bad_pair_stops_before_c6 (__main__.Bootstrap.test_bad_pair_stops_before_c6) ... ok
+test_disk_floor (__main__.Bootstrap.test_disk_floor) ... ok
+test_failed_prior_blocks_all_descendants (__main__.Bootstrap.test_failed_prior_blocks_all_descendants) ... ok
+test_foreign_work_and_lock (__main__.Bootstrap.test_foreign_work_and_lock) ... ok
+test_history_failure_then_resume (__main__.Bootstrap.test_history_failure_then_resume) ... ok
+test_nested_source_moved_or_inconsistent (__main__.Bootstrap.test_nested_source_moved_or_inconsistent) ... ok
+test_output_symlink_and_unsafe_destination (__main__.Bootstrap.test_output_symlink_and_unsafe_destination) ... ok
+test_pending_or_redirected_receipt_blocks_resume (__main__.Bootstrap.test_pending_or_redirected_receipt_blocks_resume) ... ok
+test_preflight_then_complete_and_idempotent (__main__.Bootstrap.test_preflight_then_complete_and_idempotent) ... ok
+test_source_and_data_tampering (__main__.Bootstrap.test_source_and_data_tampering) ... ok
+test_source_tree_drift_blocks_resume (__main__.Bootstrap.test_source_tree_drift_blocks_resume) ... ok
+test_swapped_c5_and_missing_sibling (__main__.Bootstrap.test_swapped_c5_and_missing_sibling) ... ok
+test_tampered_array_blocks_resume (__main__.Bootstrap.test_tampered_array_blocks_resume) ... ok
+test_tampered_verified_archive_blocks_resume (__main__.Bootstrap.test_tampered_verified_archive_blocks_resume) ... ok
+test_wrong_deep_v3_sibling_and_history_level (__main__.Bootstrap.test_wrong_deep_v3_sibling_and_history_level) ... ok
+test_wrong_nested_dependency_versions (__main__.Bootstrap.test_wrong_nested_dependency_versions) ... ok
+test_affinity_syntax_and_unassigned_cores (__main__.Guardrails.test_affinity_syntax_and_unassigned_cores) ... ok
+test_hostile_zip_members (__main__.Guardrails.test_hostile_zip_members) ... ok
+test_metadata_and_compiler_mismatches (__main__.Guardrails.test_metadata_and_compiler_mismatches) ... ok
+test_native_failure_cleans_only_the_probe (__main__.Guardrails.test_native_failure_cleans_only_the_probe) ... ok
+test_unlisted_import_is_rejected (__main__.Guardrails.test_unlisted_import_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 12.423s
+
+OK

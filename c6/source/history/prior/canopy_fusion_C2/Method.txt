@@ -1,0 +1,15 @@
+Canopy Fusion C2
+
+We used the official FOR-wood v2 scans and training labels from Lundberg et al. (Zenodo 24083541). We used the 64 unlabeled scans only for inference and file validation. All model fitting used the competition training split. We used no external training examples or pretrained models.
+
+For Finland and Sweden, we combined two 1 cm whorl probability curves with fixed equal weights. Both use robust stem-axis tracking, radial evidence and local geometry. The first averages convolutional detectors C and D for Finland and adds the local classifier B for Sweden. The second averages C, D, two independent fits F and G, an augmented sector network H and a multiscale bidirectional recurrent network N. C and D are shared. Each detector averages five grouped fits. H and N restore predictions from rotated, thinned and vertically rescaled point clouds before averaging the views.
+
+Finland uses local maxima after 3 cm Gaussian smoothing, a 0.30 threshold and 8 cm minimum spacing. Sweden uses calibrated hit probabilities. We approximate event intensity by nonnegative deconvolution and integrate over shared phases for seven upper-height scenarios and three count scales. Interval scheduling and local changes seek higher expected F1 with at least 10 cm spacing.
+
+For Norway, we tested whether localized returns aligned with whorls using plot-level sign permutations and a maximum statistic over 42 contrasts. A regularized logistic model uses radial, angular, intensity and height features. Dynamic programming selects locations at least 11 cm apart, with a cost derived from each tree's average hit probability.
+
+We retained the previous stem predictions byte for byte. They combine calibrated circle and cylinder tracking with a separate taper and regression ensemble at weights 0.8 and 0.2.
+
+We compared decoders within the four remaining blocks of each grouped outer split. For deployment we averaged the five inner score panels equally. On 189 training trees, grouped outer mean tree F1 rose from 0.80806 to 0.81265 for Finland, 0.36217 to 0.43159 for Norway and 0.77837 to 0.79865 for Sweden. Repeated development on these groups and overlapping inner fits can introduce optimism. Group resampling intervals for Finland and Sweden included zero. The final deployment ensemble has no independent blind score.
+
+OpenAI Codex assisted design, coding and checks. Earlier work included Gemini Neon on networks and diagnostics, Gemini on literature review, and Claude on planning and review. The source includes the earlier method descriptions and attribution.

@@ -1,0 +1,73 @@
+{
+  "config": {
+    "blur": {
+      "FI": 0.55,
+      "NO": 1.7,
+      "SE": 0.78
+    },
+    "branch": "wood3 tiny 14 epochs batch 10 CPU, NO fixed prior",
+    "peak_bin_m": 0.01,
+    "penalties": {
+      "FI": 0.008,
+      "NO": 0.06,
+      "SE": 0.4
+    },
+    "slice_step_m": 0.25,
+    "training": "official v2 train only"
+  },
+  "dependencies": {
+    "laspy": "2.7.0",
+    "lazrs": "0.8.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.14.1+cpu"
+  },
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "2026",
+    "RAYON_NUM_THREADS": "1"
+  },
+  "input_md5": "cb5f0fae16ed0824f964c35e7c91cd70",
+  "input_sha256": "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461",
+  "license_path": "ST_WhorlDetection_StemEstimation/LICENSE.md",
+  "license_sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+  "machine": "x86_64",
+  "output": "canopy_net.zip",
+  "output_sha256": "6c5b2833376f7d878a0ab41505313cd29d657a7404309c002c62ffa18a1a2d65",
+  "python": "3.12.3",
+  "seed": 2026,
+  "source_sha256": {
+    "README.md": "fe4d79a8d5f464d3e561d531bcb59708f8922cdd2e6ccd24d753b28bb9648829",
+    "baseline.py": "28ad64512d931889c0acad3c17b3a2547797137f8572958f52da9820e1da93bc",
+    "branches.py": "d2ff5aa686d8913cdbbf56182f270c7ee33c5e9e0768e63dbbda644c901e8ca8",
+    "calibrate.py": "dad60f1e639d17b1e4a8a9093a3f8fde146ff58c330d587bf36c45e90a336c9f",
+    "cylinder.py": "df785e4f350d5da9bb7421b6eb52ad432fdd078999c6020317252e711c155cc3",
+    "dataset.py": "9e92dd086f6057299e2d8b6676325481a2f8fdce2fbaf1136034b1881be5dacd",
+    "fit.py": "f78c0940f5649dcd3e876c6e556a294a0429493b50f1fab7f860988cc2960019",
+    "geometry.py": "1d43b0aed362de756acab94184d19d8c6de9f505857b8ca61c98dcc3bdda94ec",
+    "metrics.py": "b031de57182732907086d0b42925df1a42f62ada8508525dc6ef641dcc7a0ec2",
+    "predict.py": "468f94ab6d950b3dbd31db57db65eae2c22aa357f5c29e82b73751c758ddb6d0",
+    "reproduce.py": "d34f4145b49d826934661fa5f917b238c803ab412c7ad3beb457c49b2a99ca46",
+    "requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "robust.py": "5ec11ab0b6d97865cd9ab2e9fabde5dc48c28bbe7307eb59e4348025bb820e64",
+    "shape.py": "9d29a170148b8128b3ebf714d806ec2df625816fc3e64e62d2494d143d4963b1",
+    "sparse.py": "14724b6e9689e1460e61a1edf867c69dea7d2fea9ceaac8e531c20e6f05664ed",
+    "submission.py": "4bb87a99e49cb820da931de1921e1d63a9e4b303d022cf76b02ccf1428bef881",
+    "test_metrics.py": "376a7786b2efd4b08195cd5f0853016ec456a70cf49ba6a9e425bac8f4636cef",
+    "whorl_net/__init__.py": "923cfbe8e92a02df7ac3b6dbfb006ce14adde7d83a843f2284ff1ebaee29e39e",
+    "whorl_net/__main__.py": "2a6c6046aa7d6fa0c32aef57365e7422ed262650c1efb93ba9351f62f91d5bd4",
+    "whorl_net/adapter.py": "2ed65d13b412cd9ec9853a83ba13d15b4819356f4339f59e1d1ac5bebacf526e",
+    "whorl_net/augment.py": "9ba175036cd143ceb4c50cb6a2b350143ee58b27aa6325b463a152ee7e7dcc45",
+    "whorl_net/cli.py": "351858f721ace52ee7e7ea8738545d2e75fbc03f0bcd53b15ad08a90bc0686a8",
+    "whorl_net/metrics_bridge.py": "5654d46d31fcfccf7169b1f9f0659211336df6f496e069c392de8de60caea413",
+    "whorl_net/model.py": "4290849e873ba567f1565cbed51275e7a7a0d3177d1e4d3ec267ff8bf75317f8",
+    "whorl_net/splits.py": "d0207761f21486a1c0b280f76c9faaccf96ebe9af339a940677bb0c457963a6b",
+    "whorl_net/train_eval.py": "bd0f93cad3401ab2935f8bdf40cfba051fd87607042677944476afc238d73a45"
+  },
+  "system": "Linux",
+  "zlib": "1.3"
+}

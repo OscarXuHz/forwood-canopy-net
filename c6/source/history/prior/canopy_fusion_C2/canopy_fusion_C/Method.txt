@@ -1,0 +1,11 @@
+Canopy Fusion C
+
+We used the official FOR-wood v2 scans and training labels from Lundberg et al. (Zenodo 24083541). The 64 unlabeled scans were used for prediction. No external training data or pretrained weights were used.
+
+For Finnish whorls, we averaged two signals with equal weights. The first combines radial profiles, cylindrical branch votes and orthographic views from our earlier ensemble. The second combines two sequence networks. They use a curved stem axis, local radial evidence and multi-scale features. One network also shares a branch detector across 16 angular sectors. Each network averages five fitted models. We interpolated the second signal to the first signal's bin centres. We smoothed the resulting curve with a 1.5 cm Gaussian, refined peaks by quadratic interpolation and used a threshold of 0.35 with a minimum separation of 0.16 m. Swedish whorls retain the previous ensemble without geometric peak additions. Norwegian whorls retain the training-fitted regular grid.
+
+For stem diameters, the previous estimate contributes 80%. It combines circle and cylinder tracking with calibration and a geometric fallback. The remaining 20% comes from a separately fitted estimator that tracks stem cross sections, estimates taper and combines geometrical, regression and neural predictions. It uses a source-specific convex combination fitted on grouped training predictions. The outer 80/20 weights are the same for all sources.
+
+We fixed the two mixing ratios before evaluating the combinations. In grouped five-fold training validation, Finnish mean tree F1 increased from 0.80048 to 0.80806. The Swedish combination missed its criterion and was discarded. Stem RMSE over 3,638 scoring heights fell from 9.595 to 9.453 mm. Both adopted changes improved four of five folds. We reused training trees from previous studies. Group-resampling intervals included zero, and the hidden scores are unknown.
+
+OpenAI Codex assisted design, implementation and validation. Gemini Neon contributed the original whorl network and diagnostics. Gemini assisted with literature review. Claude contributed to planning and review. The source includes the earlier method descriptions and attribution.

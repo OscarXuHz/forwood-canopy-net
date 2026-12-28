@@ -1,0 +1,24 @@
+Canopy Fusion C5
+Development candidate for 29 December, pending independent verification
+
+Data and validation
+
+All learned parameters use the official FOR-wood v2 training set (Lundberg et al., Zenodo 24083541). We used no external training data, pretrained networks or leaderboard feedback. The 189 training trees belong to 27 groups. We held out each of five fixed blocks of whole groups. For a given outer block the other four blocks supplied four training-side validation splits. A calibration record that needed another prediction excluded its own group as well. Only the frozen inference procedure uses the 64 unlabelled scans. Source identifies the acquisition regime. No identity-specific decision rule uses a tree number.
+
+We measured mean tree F1 per source with one-to-one matching within 5 cm and ignored predictions above the highest reference plus 5 cm for scoring. Skill is the difference between mean F1 and a regular-comb score divided by one minus that comb score. A source-specific comb was selected on each outer training set from 624 alternatives. We give the three sources equal weight. This is a local estimate. Stem RMSE pools 3,638 reference heights.
+
+Retained methods
+
+The Swedish detector averages two trained estimates of a whorl within 5 cm on a 1 cm grid. L combines six equally weighted axial, angular and recurrent models, with five fitted replicas per component. P uses radial bands and sectors to project branch evidence toward the stem. The Finnish detector uses 37.5% L, 37.5% P and 25% Whorl1. The last model combines a temporal convolution with a distribution over successive whorl spacings. Both sources retain their previously selected expected-F1 deployment decoder with training-side calibration. It integrates over height and count uncertainty, schedules disjoint intervals and refines the positions.
+
+The Norwegian detector uses 75% J and 25% of the new Norway probability. J is a regularized logistic classifier using radial return profiles at several spatial scales. The new model tracks the stem, groups returns by sector and distance to the surface and projects votes along nine possible slopes. It uses 121 features, six dilated residual blocks, three training seeds and a held-out affine calibration of the log odds. J estimates a hit under its scoring convention. The new model estimates a hit over the whole tree. The mixture is a fixed decision score. J uses the nearest-centimetre upper endpoint. We pad a single missing last cell with zero if the common grid extends one cell further. The original J dynamic program selects positions at least 11 cm apart. Its per-position cost is the mean mixed score divided by one plus that mean. An empty solution falls back to one maximum.
+
+The entire diameter table is inherited unchanged from C3 and C4. Its fixed blend uses 80% of the original geometric tracking and taper estimator and 20% of an independently fitted nonnegative combination of geometric, ridge and neural estimates. All stem heights and original rows are preserved.
+
+Decision and uncertainty
+
+The four tests and all weights were fixed before assessment. A whorl replacement needed a gain of at least 0.003, strict improvement in at least three folds and half of the groups, and a positive gain after every single-group deletion. The stem test required a reduction of 0.10 mm, the same stability conditions, and no source deterioration above 0.15 mm. We retained C4 for Finland, Sweden and stems. Only Norway passed. Its mean F1 rose from 0.431592 to 0.434956 on 33 trees in 16 groups. Three folds and nine groups improved. Excluding the strongest group left a gain of 0.001197. The central 95% interval across 20,000 group resamples was -0.003382 to 0.010296. Finland and Sweden remain at 0.831377 and 0.819459. The equal-source Skill estimate changed from 0.479863 to 0.481621. Stem RMSE remains 9.452737 mm.
+
+The gates and earlier model development repeatedly used the same groups. Selection can inflate apparent gains. The resampling interval describes sensitivity to group composition with the fitted predictions fixed. It does not include model refitting or selection uncertainty. Performance on new sites remains unknown.
+
+OpenAI Codex assisted design, implementation and verification. Earlier work included Gemini Neon on the original whorl networks and diagnostics, Gemini on literature review and Claude on planning and review. Earlier methods and attribution accompany the upstream code.

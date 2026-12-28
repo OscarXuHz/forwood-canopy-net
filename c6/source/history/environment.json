@@ -1,0 +1,11 @@
+{
+ "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+ "system": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+ "versions": {
+  "laspy": "2.7.0",
+  "lazrs": "0.8.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "torch": "2.14.1+cpu"
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "adopt": true,
+  "at": "2026-12-28T02:08:49+08:00",
+  "bootstrap_audit": {
+    "A": "M",
+    "B": "C5",
+    "F1_hi": "0.020689006256592073",
+    "F1_lo": "-0.001790657311627208",
+    "F1_median": "0.010208958177504234",
+    "F1_positive": "0.9522",
+    "P_hi": "0.016079280624794776",
+    "P_lo": "0.00018590710848862452",
+    "P_median": "0.008667485221898134",
+    "P_positive": "0.9773",
+    "R_hi": "0.02795338134125047",
+    "R_lo": "-0.01446187766770233",
+    "R_median": "0.00770660314734445",
+    "R_positive": "0.7609"
+  },
+  "evidence": "d34dce69349a0596085e3eb16ce90711f6dc0d8eaaf1656390ae71b48a28d50a",
+  "fold": {
+    "C5_trees": 0,
+    "M_trees": 33,
+    "decisions": 5,
+    "gain": 0.010142328038721612,
+    "held": "fold",
+    "positive": true,
+    "take_M": 5
+  },
+  "group": {
+    "C5_trees": 0,
+    "M_trees": 33,
+    "decisions": 16,
+    "gain": 0.010142328038721612,
+    "held": "group",
+    "positive": true,
+    "take_M": 16
+  },
+  "main": {
+    "after_best": 0.008362374519653156,
+    "best": "NO-plot19",
+    "failed": "",
+    "gain": 0.010142328038721612,
+    "groups": 16,
+    "min_delete": 0.007526339826458842,
+    "nfolds": 5,
+    "passed": true,
+    "required_groups": 8,
+    "up_folds": 5,
+    "up_groups": 11,
+    "worst_delete": "NO-plot2"
+  },
+  "name": "C6",
+  "policy": "M",
+  "primary": "M",
+  "protocol": "34050d0163b62ddd77eb247b4a2aafc9b909e6ca75f0ace5018092812f8345f6",
+  "technical": true
+}

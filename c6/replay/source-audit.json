@@ -1,0 +1,580 @@
+{
+  "bytes": 12839481,
+  "checksum_lists": {
+    "EXPECTED.sha256": {
+      "entries": 10,
+      "sha256": "2d7cdd66b98437da7564cef24a4648c1fd654692331c06f80b6a753251a914f5"
+    },
+    "MANIFEST.sha256": {
+      "entries": 246,
+      "sha256": "888bdcc042b062dacf2263ed749c0234bf0b117c3c882c052429c06c8eacc4d6"
+    },
+    "MODEL_FILES.sha256": {
+      "entries": 10,
+      "sha256": "968ad87e3c5151429797dd6f8263bd31978a2adf1d0b058d5145105f50a549da"
+    },
+    "history/EXPECTED.sha256": {
+      "entries": 3,
+      "sha256": "e70026f674b49321c4cdd8f0325b85442018e63f8f82bdef69488686dcbd8241"
+    },
+    "history/MANIFEST.sha256": {
+      "entries": 213,
+      "sha256": "1cf242c491872e166023ec80cabb545ad1bd0f1401675b4f2634e2a514325723"
+    },
+    "history/MODEL_FILES.sha256": {
+      "entries": 35,
+      "sha256": "13412fbb14c486090d8dd0145a556f69ed90d2c831cc7ee695e8fb66669f7b80"
+    },
+    "history/prior/EXPECTED.sha256": {
+      "entries": 1,
+      "sha256": "75223d34407cdb0fef85ba2cf3dbb2b9f07d39e1d86a18627d1352b9c885e580"
+    },
+    "history/prior/MANIFEST.sha256": {
+      "entries": 148,
+      "sha256": "80e6020199f91a43fc35bd31fbf51b4ad2b0fb1046100d18475a6da51e276c3e"
+    },
+    "history/prior/canopy_fusion_C2/EXPECTED.sha256": {
+      "entries": 1,
+      "sha256": "9f8c180acfa806e3bd04b162c7db3ebf658d1cdd5aca5ed62b6df7d536f99e0f"
+    },
+    "history/prior/canopy_fusion_C2/MANIFEST.sha256": {
+      "entries": 134,
+      "sha256": "28e278ec34d1ccc74814e2c66cdd336c385465be57031f4a249b0f7d295a2eef"
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/EXPECTED.sha256": {
+      "entries": 1,
+      "sha256": "340dc4b49c3fa49be121858afef92b0d67b88f8781a950791357d6d94492f62a"
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/MANIFEST.sha256": {
+      "entries": 110,
+      "sha256": "43b2d41810dbb485d18238f84cae24e4135aa5d814d01e351a9805028ec47521"
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/EXPECTED.sha256": {
+      "entries": 1,
+      "sha256": "e09a8a33f24cf9760f29884e4973088d8ab79cbf5ed614911b6e2723a0d01441"
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/MANIFEST.sha256": {
+      "entries": 82,
+      "sha256": "d7bceb0a7a4909ee49069f1b70d141793f81dc9aae915c106de7aa4ae85374d7"
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/decoder.sha256": {
+      "entries": 1,
+      "sha256": "e71c4a429f676eb4484cb295891579315f213dc6ce887c31c5258a927ecd10e4"
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/EXPECTED.sha256": {
+      "entries": 1,
+      "sha256": "b975bd6c8fc4fabcd11f8eb9fab0d76d2bbb1941cbe66d2126550743cedcd57c"
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/MANIFEST.sha256": {
+      "entries": 73,
+      "sha256": "055a3b3834ebcef2e141d591260f4b684731ed2163b7021a19fff38bea382faa"
+    }
+  },
+  "files": 247,
+  "imports": {
+    "external_roots": [
+      "laspy",
+      "numpy",
+      "scipy",
+      "torch"
+    ],
+    "python_files_parsed": 120
+  },
+  "joint_files": 26,
+  "line_evidence": {
+    "history/Whorl1/build.sh": {
+      "-std=c++17": [
+        2
+      ],
+      "g++": [
+        2
+      ],
+      "renewal.cpp": [
+        2
+      ],
+      "renewal.so": [
+        2
+      ]
+    },
+    "history/anonymous.py": {
+      "len(os.sched_getaffinity(0))==1": [
+        16
+      ]
+    },
+    "history/assemble.py": {
+      "canopy_fusion_C4.zip": [
+        56
+      ],
+      "canopy_fusion_C5.zip": [
+        61
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/config.py": {
+      "b6e2355d6dda7187c5c93860701f532b5b6bf388e0ca830f56563e5af9e749b8": [
+        15
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/fit.sh": {
+      "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461": [
+        8
+      ],
+      "for comp in whorl stem": [
+        13
+      ],
+      "for what in train infer": [
+        12
+      ],
+      "rebuild.py": [
+        15
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/render.py": {
+      "63797cb78ea0ee3dd507b531521b64855945944509b4a27d949ae71563685965": [
+        16
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/run.sh": {
+      "\"$out/legacy\"": [
+        17,
+        21
+      ],
+      "EXPECTED.sha256": [
+        39
+      ],
+      "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461": [
+        13
+      ],
+      "fit.sh": [
+        27
+      ],
+      "probabilities.npz": [
+        34,
+        35
+      ],
+      "render.py": [
+        34
+      ],
+      "v7/run.sh": [
+        17,
+        21
+      ],
+      "verify.py": [
+        35
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/rewrite.py": {
+      "0be25da87a40ffe95a66a925a76cad94dbda81e9da5d19447c122bc985cfe110": [
+        5
+      ],
+      "2f65e87f66542d444563cd6be86c726b48cefd2efb29c86010e27f49bdbee1cc": [
+        6
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/run.sh": {
+      "\"$out/v6\"": [
+        23
+      ],
+      "EXPECTED.sha256": [
+        31
+      ],
+      "rewrite.py": [
+        26
+      ],
+      "v6/run.sh": [
+        23
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/control.py": {
+      "a062409420994cffcb3bef8c94b3ff482ad111c0d941ad83f45334bb73b63e5a": [
+        15
+      ],
+      "c0c53bb0501c4eca24aee5c5cfbb413ad8fffecea9eff1ccdd24fc3ed4f4bf25": [
+        14
+      ],
+      "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461": [
+        12
+      ],
+      "f6df6aa49ff8c8def44814bd4cef43f510370266ebfa00ee444d3d2b66463c14": [
+        13
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/curve/run.sh": {
+      "full.py": [
+        8
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/cylinder/run.sh": {
+      "full.py": [
+        7
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/run.sh": {
+      "\"$out/base\"": [
+        20
+      ],
+      "\"$out/base-v3\"": [
+        22
+      ],
+      "EXPECTED.sha256": [
+        41
+      ],
+      "cd \"$out/integration\"": [
+        41
+      ],
+      "control.py": [
+        29
+      ],
+      "curve cylinder views": [
+        33
+      ],
+      "fuse.py": [
+        39
+      ],
+      "len(os.sched_getaffinity(0))==2": [
+        19
+      ],
+      "v4/run.sh": [
+        20
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/build.py": {
+      "9073725377e9d65ee8ddab9f8a1a371a7cecde1d05d87462a8d8e922b0b15e77": [
+        11
+      ],
+      "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461": [
+        12
+      ],
+      "f09332d2ccd0461ede05effb4f78e77ddfafab3671640b81edbe685524047dc9": [
+        13
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/run.sh": {
+      "\"$out-v3\"": [
+        12
+      ],
+      "build.py": [
+        17
+      ],
+      "v3/reproduce.sh": [
+        12
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/base/finalize.py": {
+      "8ee2181bd5845dfe85390a40060384f6e4d7582149beafdf0c66b43b2560eb72": [
+        11
+      ],
+      "canopy_net_v2.zip": [
+        40
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/base/nested.py": {
+      "b6e2355d6dda7187c5c93860701f532b5b6bf388e0ca830f56563e5af9e749b8": [
+        18
+      ],
+      "def blind_feature(z,k": [
+        37
+      ],
+      "src=SimpleNamespace(read=read)": [
+        44
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/base/original.json": {
+      "6c5b2833376f7d878a0ab41505313cd29d657a7404309c002c62ffa18a1a2d65": [
+        40
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/base/replay.py": {
+      "baseline_check.zip": [
+        53
+      ],
+      "canopy_net_no_v2.zip": [
+        10
+      ],
+      "canopy_net_v2.zip": [
+        79
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/base/run.sh": {
+      "replay.py": [
+        9
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/deploy.py": {
+      "from judge import fit_rule,predict": [
+        6
+      ],
+      "from train import": [
+        7
+      ],
+      "model(sorted(D)": [
+        55
+      ],
+      "query(net,": [
+        56,
+        118
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/judge.py": {
+      "def run(root,rnd):": [
+        61
+      ],
+      "env()": [
+        62
+      ],
+      "if __name__=='__main__'": [
+        101
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/pipeline.py": {
+      "0e00c062a3518464adeb5853396943fc36cba23f78552f8c5d9582a5e4c9ca0d": [
+        45
+      ],
+      "86_000_000_000": [
+        18
+      ],
+      "deploy.py": [
+        19
+      ],
+      "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461": [
+        46
+      ],
+      "sorted(os.sched_getaffinity(0))": [
+        67
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/reproduce.sh": {
+      "\"$out/v2\"": [
+        14
+      ],
+      "base/run.sh": [
+        14
+      ],
+      "pipeline.py": [
+        19
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/train.py": {
+      "def env():": [
+        14
+      ],
+      "if __name__=='__main__'": [
+        80
+      ],
+      "{18},{23}": [
+        15
+      ]
+    },
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/views/run.sh": {
+      "full.py": [
+        9
+      ]
+    },
+    "history/prior/canopy_fusion_C2/render.py": {
+      "156d2450f863060ae89ebc0a329b71a94f55c2f5a61da66c72d2a9f369fde83e": [
+        88
+      ]
+    },
+    "history/prior/canopy_fusion_C2/run.sh": {
+      "\"$out/c1\"": [
+        17
+      ],
+      "EXPECTED.sha256": [
+        31
+      ],
+      "canopy_fusion_C/run.sh": [
+        17
+      ],
+      "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461": [
+        13
+      ],
+      "rebuild.py": [
+        26
+      ],
+      "render.py": [
+        29
+      ],
+      "verify.py": [
+        30
+      ]
+    },
+    "history/prior/render.py": {
+      "57d4a19fae909fa6f45f8b6b79cd196be2d433b10d5bc2b7b542345fce7112ac": [
+        52
+      ]
+    },
+    "history/prior/run.sh": {
+      "\"$out/previous\"": [
+        17
+      ],
+      "\"$out/previous/weights\"": [
+        19
+      ],
+      "EXPECTED.sha256": [
+        37
+      ],
+      "canopy_fusion_C2/run.sh": [
+        17
+      ],
+      "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461": [
+        13
+      ],
+      "pfit.py": [
+        31
+      ],
+      "render.py": [
+        35
+      ],
+      "validate.py": [
+        36
+      ]
+    },
+    "history/replay.sh": {
+      "3566c64e6acd26cd6539a630a0ee4fd1317f4fdff15697d64e89ad6b26134f41": [
+        22
+      ],
+      "EXPECTED.sha256": [
+        37
+      ],
+      "[[ $# == 3 ]]": [
+        16
+      ],
+      "anonymous.py": [
+        32
+      ],
+      "assemble.py": [
+        35
+      ],
+      "audit_run.py": [
+        36
+      ],
+      "bash build.sh": [
+        25,
+        29
+      ],
+      "cd \"$out/work\"": [
+        24
+      ],
+      "cp -R \"$src/.\" \"$out/work/\"": [
+        23
+      ]
+    },
+    "history/twice.py": {
+      "canopy_fusion_C4.zip": [
+        9
+      ],
+      "canopy_fusion_C5.zip": [
+        10
+      ]
+    },
+    "infer_native.py": {
+      "12d86f5aa276b2e68774b52d34c47e777fafc0d8b1cdbf73c8d840feec1f5a33": [
+        11
+      ],
+      "canopy_fusion_C6.zip": [
+        50
+      ],
+      "len(os.sched_getaffinity(0))==1": [
+        13
+      ]
+    },
+    "replay.sh": {
+      "EXPECTED.sha256": [
+        19
+      ],
+      "[[ $# == 3 ]]": [
+        4
+      ],
+      "cd \"$out\"": [
+        16
+      ],
+      "check_rows.py": [
+        18
+      ],
+      "infer_native.py": [
+        17
+      ]
+    },
+    "twice.py": {
+      "canopy_fusion_C6.zip": [
+        7
+      ]
+    }
+  },
+  "official_v2_sha256_expected": "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461",
+  "output_pins": {
+    "c6": {
+      "arrays/plot11_tree16.npz": "eb41f470ceff11bb8dd3ec161d2f76131dd0d09ac5c83136a579a760da21517f",
+      "arrays/plot11_tree21.npz": "a4a11630161d9686865943e5cbad4620a694a4e57b1098c6e66e497d61b9a4af",
+      "arrays/plot18_tree7.npz": "850871bff690903bc77e025a64dde6bc58a09ba3c3475ce1effc740fec8af009",
+      "arrays/plot19_tree7.npz": "9cf4a8cd5bcfe23dd711579191c92169ab167b0b9a3fb1729baa337a23309362",
+      "arrays/plot21_tree2.npz": "54035548b96a775cef9809d72bfad641dd2cc3f4f5252965e3b60a757bedb631",
+      "arrays/plot23_tree10.npz": "55fd3bff4d4e51811858900d4349fc8d6e1b2ed442544a10f4825fd8908428c6",
+      "arrays/plot8_tree5.npz": "c6f32bb9d675bf2ea5378ea7fcea93d9d2f1c45589ecbf96e22e62273779f29c",
+      "canopy_fusion_C6.zip": "b05cb156046919f1341503bbf269f5929d836fe9d32b6d78be0cc09c4ecd3db3",
+      "check.json": "987f95a5eb7715c771b3249060eb7b2ee447353a23855f7775de62e4612a0d0a",
+      "manifest.json": "cf1b7309f525fd121c9e98a3e3f0a1c413e6749c3f7b048ddb4e8efb6268ac3e"
+    },
+    "history": {
+      "canopy_fusion_C4.zip": "12d86f5aa276b2e68774b52d34c47e777fafc0d8b1cdbf73c8d840feec1f5a33",
+      "canopy_fusion_C5.zip": "56fc8d4c66aa9e25f9d8abee924020538592561c38a646a31fcdd313c98b0541",
+      "manifest.json": "84c7513bf3c66205ce4c54f8f7111af860caf4d350bde0519882e2d1f7e11ed4"
+    },
+    "prior": {
+      "canopy_fusion_C3.zip": "3566c64e6acd26cd6539a630a0ee4fd1317f4fdff15697d64e89ad6b26134f41",
+      "previous/c1/canopy_fusion_C.zip": "156d2450f863060ae89ebc0a329b71a94f55c2f5a61da66c72d2a9f369fde83e",
+      "previous/c1/legacy/canopy_whorl_v7.zip": "63797cb78ea0ee3dd507b531521b64855945944509b4a27d949ae71563685965",
+      "previous/c1/legacy/v6/base-v3/a/lock.json": "f6df6aa49ff8c8def44814bd4cef43f510370266ebfa00ee444d3d2b66463c14",
+      "previous/c1/legacy/v6/base-v3/b/lock.json": "f6df6aa49ff8c8def44814bd4cef43f510370266ebfa00ee444d3d2b66463c14",
+      "previous/c1/legacy/v6/base-v3/canopy_whorl_night.zip": "9073725377e9d65ee8ddab9f8a1a371a7cecde1d05d87462a8d8e922b0b15e77",
+      "previous/c1/legacy/v6/base-v3/v2/baseline_check.zip": "6c5b2833376f7d878a0ab41505313cd29d657a7404309c002c62ffa18a1a2d65",
+      "previous/c1/legacy/v6/base-v3/v2/canopy_net_no_v2.zip": "8ee2181bd5845dfe85390a40060384f6e4d7582149beafdf0c66b43b2560eb72",
+      "previous/c1/legacy/v6/base-v3/v2/canopy_net_v2.zip": "0e00c062a3518464adeb5853396943fc36cba23f78552f8c5d9582a5e4c9ca0d",
+      "previous/c1/legacy/v6/base/canopy_whorl_v4.zip": "c0c53bb0501c4eca24aee5c5cfbb413ad8fffecea9eff1ccdd24fc3ed4f4bf25",
+      "previous/c1/legacy/v6/integration/a/probabilities.npz": "2f65e87f66542d444563cd6be86c726b48cefd2efb29c86010e27f49bdbee1cc",
+      "previous/c1/legacy/v6/integration/b/probabilities.npz": "2f65e87f66542d444563cd6be86c726b48cefd2efb29c86010e27f49bdbee1cc",
+      "previous/c1/legacy/v6/integration/canopy_whorl_v6.zip": "0be25da87a40ffe95a66a925a76cad94dbda81e9da5d19447c122bc985cfe110",
+      "previous/canopy_fusion_C2.zip": "57d4a19fae909fa6f45f8b6b79cd196be2d433b10d5bc2b7b542345fce7112ac"
+    }
+  },
+  "reference_environment": {
+    "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+    "system": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "versions": {
+      "laspy": "2.7.0",
+      "lazrs": "0.8.2",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "torch": "2.14.1+cpu"
+    }
+  },
+  "requirements": {
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/curve/requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/cylinder/requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/base/joint/requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "history/prior/canopy_fusion_C2/requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "history/prior/requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "history/requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc",
+    "requirements.txt": "ca24e084caa1f450db22b1dd1f60183429bd56bd684eafb1bbb246d509972bcc"
+  },
+  "scope": "Source only. No dataset, model execution or produced output verified.",
+  "scripts": {
+    "history/Whorl1/build.sh": "1f3763397a8971476b65fd538f2598dd7fa615bd85c384c024f633e84014148f",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/fit.sh": "21145e105707bf203d298fb02492d49d82f3364fd0bda43324bd9d49cd7a8957",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/run.sh": "6e14eb9526135209e32eae49ddbe2ef9593d3aee21b7f4ce3374225ca82007a2",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/run.sh": "bce172cb445b65e954eb791e2702ebe22d63b848378e5ae62b4115973da4f627",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/curve/run.sh": "a3c8c533a84b7093e3a463c9d1c32483769808ecbddd1169bf50f42a24399bde",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/cylinder/run.sh": "d4a605acdb5b735f1fc3797f0908485fc3ba6cf74af2facda59411fbba99dd7d",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/run.sh": "600f50618f87c9e3cb2639fae3d5dbb50f0587014df7dbb73bd06ffe7b536121",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/run.sh": "fa57101eab19f34e9422ac5b64da33544a2539b6b0fcd777de3c4a8932a5b316",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/base/run.sh": "77e26b519527773d6053f46f5fb46bc325cc1d4fca9545b3911ffeb0d64b8b9a",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/v4/v3/reproduce.sh": "62cb997a8561ae69304980cfe60b863eb7c1b76f09017305b82fff7cb6c99d5e",
+    "history/prior/canopy_fusion_C2/canopy_fusion_C/v7/v6/views/run.sh": "93a7ca97b0f537a4e1243a9c4ae52a36933477b2b4cbf0336c713cbfcb70db88",
+    "history/prior/canopy_fusion_C2/run.sh": "7be192eabc3af065987dc15819dd55355f96d50dbf23b723f42202c98571c4a8",
+    "history/prior/run.sh": "b337a8fffb2bf9a6bad15080de047ec1e7e796e271e8a02c4edd6a3716f30c22",
+    "history/replay.sh": "b166a995b263cf7aabac42f185fd902b07e1e2efa416336035ab0623318be59b",
+    "replay.sh": "95eff04be0be442ec23a6b306af6f73934a022447a1cc7d66095e42a2efe0ad3"
+  },
+  "source_sha256": "53b6bf11e990a9aed9db13f2bd21344969545eaeaf451717129c5c0e150c8c00",
+  "zlib": "1.3"
+}

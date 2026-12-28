@@ -1,0 +1,5 @@
+Canopy Whorl v4 uses only the official FOR-wood v2 dataset (Lundberg et al., Zenodo 24083541). For Norway we selected a regular whorl grid after reviewing training comparisons. We searched 624 combinations of start height, phase and spacing by mean per-tree F1. Each validation fold excluded entire plots. Fitting all 33 training trees selected a 1.40 m start and 0.11 m spacing. Predictions stop below the maximum scan height plus 5 cm. The official reference parameters are unknown.
+
+For Finland and Sweden we average 15 one-dimensional convolutional networks trained on radial point-count profiles. Training folds determine peak thresholds and minimum distances. Sweden also uses geometric peaks. Stem estimates retain the preceding version's circle and cylinder tracking, training-based calibration, fallback for unreliable scans and a separate geometric blend for Norway.
+
+OpenAI Codex assisted implementation and validation. Gemini Neon contributed the original whorl network and diagnostics. No external training data or pretrained models were used.
