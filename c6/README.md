@@ -27,4 +27,6 @@ We ran this command from an empty directory on Linux on 28 December 2026. It fin
 
 The files in source and replay are byte-identical to the versions used in that run, so their checksums stay valid. Some status notes inside them were written before the run and before release. This page has the current status.
 
+Correction, 28 December 2026: the method notes inside the frozen source say that we used no leaderboard feedback. That is incomplete. The results of our first submission led us to add the general stem safeguard described in [v2](../v2/README.md). [Method.txt](Method.txt) in this folder has the corrected statement. The predictions are unchanged.
+
 The repository contains no point clouds, reference labels or prediction archives. The dataset is by Lundberg et al. (2026). Zenodo lists it as CC BY 4.0, while the licence inside the archive and the challenge pages say CC BY-SA 4.0. We follow the stricter terms.
