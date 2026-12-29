@@ -1,0 +1,195 @@
+{
+  "comparison": {
+    "byte_comparison": "identical",
+    "independent_files": true,
+    "outer_including_parent_inventory": {
+      "arrays": 429,
+      "bytes": 959891,
+      "files": 133,
+      "values": 66045
+    },
+    "parent_totals": {
+      "arrays": 16069,
+      "bytes": 1256590680,
+      "files": 1391,
+      "values": 297848778
+    },
+    "totals": {
+      "arrays": 16498,
+      "bytes": 1257550571,
+      "files": 1524,
+      "values": 297914823
+    }
+  },
+  "implementation_manifest_sha256": "0875be55a6377d1a977689b3148e675ef22aba1269c85f495bd4b429cbaf14da",
+  "independent_outputs": {
+    "fresh_directories": 2,
+    "parallel": true,
+    "process_exit_codes": [
+      0,
+      0
+    ],
+    "same_host": true
+  },
+  "parent_files_sha256": "6a5c02180df78aedbf38a3402660d846e4fca2bab2d1281980bdf02379303c3f",
+  "parent_zip_sha256": "eab825486157bf20b60f6bf870c1ae8f328994b7b7f8aee3b925935f630540a8",
+  "prediction": {
+    "changed_stem_rows": {
+      "FI": 1233,
+      "NO": 193,
+      "SE": 212
+    },
+    "grid_sha256": "f27f5115509f8416fbe96e6ec7b8e96f2d36d52fcca74dfe19a906ef9b39bb9e",
+    "tables": {
+      "branch_references.csv": {
+        "bytes": 63127,
+        "rows": 3157,
+        "sha256": "5484e1b9a3b9da3a577f5426468e0cdf6d5c842d8521d791db0fb5a9c4bf6f2a"
+      },
+      "stem_references.csv": {
+        "bytes": 43562,
+        "rows": 1709,
+        "sha256": "a36cbd150a6be2a9845a7ed30c0462cf186deb1190d8a56b7e990fed41f38e13"
+      }
+    },
+    "trees": {
+      "FI": 45,
+      "NO": 7,
+      "SE": 12
+    },
+    "zip_sha256": "2891445162c993f2d4a45f63f1b6db2d9ded7fbffceed1d276f271cfd88ceeb7"
+  },
+  "receipt_sha256": "c0d28c6230e2d1bacdbfcb56391c4b11398a3ff5c79597607c5a0c20a95575dc",
+  "release": "Canopy Fusion W29",
+  "report_sha256": "bab44330416faf55279f1021c17faf7d4b107abe8e4395f1398f2abc3be3cb52",
+  "scope": "The build comparison checks reproducibility. The separate grouped training evaluation estimates stem error on the development groups.",
+  "separate_grouped_training_evaluation": {
+    "all_predeclared_checks_passed": true,
+    "by_block": {
+      "0": {
+        "groups": 5,
+        "heights": 747,
+        "rmse_mm": {
+          "candidate": 9.885165149257555,
+          "cv2": 10.344457963868498,
+          "equal4": 10.385161039716657
+        },
+        "trees": 41
+      },
+      "1": {
+        "groups": 5,
+        "heights": 724,
+        "rmse_mm": {
+          "candidate": 9.090051490165116,
+          "cv2": 9.9835547307486,
+          "equal4": 9.829403804000549
+        },
+        "trees": 35
+      },
+      "2": {
+        "groups": 6,
+        "heights": 621,
+        "rmse_mm": {
+          "candidate": 8.585687328986118,
+          "cv2": 9.105306263453397,
+          "equal4": 9.189624174304623
+        },
+        "trees": 34
+      },
+      "3": {
+        "groups": 5,
+        "heights": 634,
+        "rmse_mm": {
+          "candidate": 8.038950171027029,
+          "cv2": 8.138117220845409,
+          "equal4": 8.320806769053338
+        },
+        "trees": 31
+      },
+      "4": {
+        "groups": 6,
+        "heights": 912,
+        "rmse_mm": {
+          "candidate": 8.371375890258205,
+          "cv2": 8.885026768064495,
+          "equal4": 8.883626323435378
+        },
+        "trees": 48
+      }
+    },
+    "by_country": {
+      "FI": {
+        "groups": 6,
+        "heights": 2463,
+        "rmse_mm": {
+          "candidate": 8.656530458851574,
+          "cv2": 8.998364464143583,
+          "equal4": 8.981976769640294
+        },
+        "trees": 131
+      },
+      "NO": {
+        "groups": 16,
+        "heights": 844,
+        "rmse_mm": {
+          "candidate": 10.28283426935761,
+          "cv2": 11.317815767159646,
+          "equal4": 11.402721348336687
+        },
+        "trees": 33
+      },
+      "SE": {
+        "groups": 5,
+        "heights": 331,
+        "rmse_mm": {
+          "candidate": 5.405345956590754,
+          "cv2": 5.503847473533275,
+          "equal4": 5.601308386773866
+        },
+        "trees": 25
+      }
+    },
+    "controls": {
+      "cv2": "Fold-specific Cv2 at full precision",
+      "equal4": "Four-profile mean rounded to seven decimal places in metres"
+    },
+    "design": "Five original grouped training blocks. All three methods used matched held-out trees. Sites were reused during development.",
+    "evaluations": 1,
+    "minimum_pooled_gain_mm_after_one_group_removed": {
+      "cv2": 0.4168353980840648,
+      "equal4": 0.4877809656343452
+    },
+    "paired_inventory_sha256": "c53bbf482374f2f16928dd42a38f193e3b318bdce58cb55b3e81103f59be9e9d",
+    "pooled": {
+      "groups": 27,
+      "heights": 3638,
+      "rmse_mm": {
+        "candidate": 8.827325001025311,
+        "cv2": 9.343010211676866,
+        "equal4": 9.361536627664917
+      },
+      "trees": 189
+    },
+    "report_sha256": "211c469aa61f835a68b151e942b3af9bfacac8468e232ebf34278fd09d67df87",
+    "wins_in_five_blocks": {
+      "cv2": 5,
+      "equal4": 5
+    }
+  },
+  "stem_audit": {
+    "files": 129,
+    "finland_kernel_check": {
+      "audit_index_sha": "4a0a61c86dcbd3942666e54eda5df6c159e9fd2d84fd8085c38bf8611a218695",
+      "different_rows": 0,
+      "kernel": {
+        "active_sha256": "3f8d47a02ba4e07025684c6a1a41afe09b2be54f71fa036ba2f80af351ff6f58",
+        "calibration_sha256": "00586b4301b59973c6eeab676370b1ac25d81a3914b5e6ad8a607c464ff521dd",
+        "different_elements": 10,
+        "max_abs": 1.734723475976807e-18,
+        "parent_f64le": "87d11796f9eba6b000966f7cc7505903a20c99e4e605619864268e3c85ee723f",
+        "parent_file_sha256": "46e68b510bedb48b1279ed12dafe80e0b5ff8f2c0cc463543c52538a2716107a",
+        "registered_f64le": "1ae934073af4e3add2acfb44ae8722748d1f1b0695dbcf4769b72d1276f48139"
+      }
+    }
+  }
+}

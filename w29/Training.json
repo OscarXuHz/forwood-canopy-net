@@ -1,0 +1,377 @@
+{
+  "release": "Canopy Fusion W29",
+  "scope": "Training only. The parent section records M29 memberships. W29 uses the registered Finnish kernel and five Norwegian calibrations in addition to the parent fits.",
+  "official_input_sha256": "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461",
+  "parent_training_record_sha256": "821537006030754d0e989ade328ff42387070c74922651e16a373dc5a224db4c",
+  "parent": {
+    "C_v2": "By source. Fixed fit coefficients. FI offsets regenerated from training heights.",
+    "S1_and_S2": {
+      "0": {
+        "fitted": 148,
+        "omitted": 41,
+        "omitted_groups": [
+          "FI-7",
+          "NO-plot2",
+          "NO-plot4",
+          "NO-plot5",
+          "SE-edge"
+        ],
+        "sha256": "7b9cc9b50cda69f27e23d7031cb6c477addc2d5d71a9ad3ddcb39419e1549160"
+      },
+      "1": {
+        "fitted": 154,
+        "omitted": 35,
+        "omitted_groups": [
+          "FI-2",
+          "NO-plot1",
+          "NO-plot13",
+          "NO-plot6",
+          "SE-north"
+        ],
+        "sha256": "562faea386acb04816b892bfba08359575abc83779eeae0f785509c55f710895"
+      },
+      "2": {
+        "fitted": 155,
+        "omitted": 34,
+        "omitted_groups": [
+          "FI-3",
+          "NO-plot11",
+          "NO-plot12",
+          "NO-plot16",
+          "NO-plot8",
+          "SE-center"
+        ],
+        "sha256": "fe605d20af32a47dd713ab99c6f476d614ad9f5352a6e38cd9454d3a9f5fd9de"
+      },
+      "3": {
+        "fitted": 158,
+        "omitted": 31,
+        "omitted_groups": [
+          "FI-6",
+          "NO-plot17",
+          "NO-plot18",
+          "NO-plot19",
+          "SE-west"
+        ],
+        "sha256": "c03046f9bff89a9e2bcd45711496a66ad2f33a52179eb0b8bc8524f1dc73cddd"
+      },
+      "4": {
+        "fitted": 141,
+        "omitted": 48,
+        "omitted_groups": [
+          "FI-1",
+          "FI-4",
+          "NO-plot22",
+          "NO-plot3",
+          "NO-plot7",
+          "SE-road"
+        ],
+        "sha256": "b268b21eefee26a0f50d8b1d6dfa2428d382efa41d042dc3101b290c16561254"
+      }
+    },
+    "S2_seeds": [
+      1228021,
+      1228022,
+      1228023
+    ],
+    "S2_steps_per_fit": 410,
+    "V2_calibration": "SE",
+    "V2_features": 43,
+    "W2_K_contributors": 5,
+    "W2_seeds": [
+      122824,
+      122825,
+      122826
+    ],
+    "W2_updates": [
+      900,
+      640
+    ],
+    "X2_fit": "FI",
+    "X2_points_in_fit": 1793,
+    "by_source": {
+      "FI": {
+        "sha256": "36b3832eefd6863e500985f505b882209ca8c478c122094735b498dda0a3b19d",
+        "trees": 131
+      },
+      "FI_transfer_pre": {
+        "sha256": "335f60d9058bfde5d8fe72cf45cd20c70956fd50549c1aaf8294b13585e143f0",
+        "trees": 58
+      },
+      "NO": {
+        "sha256": "9f416cc5569620c180f198762e1461e3ad0c79a979c2766d3eda2d30b2d27dfb",
+        "trees": 33
+      },
+      "SE": {
+        "sha256": "ef88c54eca0f7360b1c864312595014ac1926e95c641c3e959906a61f5be11b7",
+        "trees": 25
+      },
+      "all": {
+        "sha256": "3654a2af730a6b99b0abc7be880b233d3a337244da8fe4213292ba1865034a8e",
+        "trees": 189
+      }
+    },
+    "core": {
+      "0": {
+        "L": {
+          "plots": 9,
+          "sha256": "f0843ed6750b919893519b2a046942bb874c6d8560ab39dd13d87e0bfa5166c9",
+          "trees": 122
+        },
+        "L_checkpoints": {
+          "C": "13656d951d08b53331f7566d6fbf1a0da93265140c88b111521670cfea7bfd5d",
+          "D": "3f510920e092c83286cf6269828e4085c92e24e2e0dbf7e203c89737ed30c16e",
+          "F": "c260bd57d6c6e83110462c3fc82c9ff28c6cd43ea2016534bcb18a9e0879e2ec",
+          "G": "7511a7bda236cf22494898be2d705c6905e2188859ee6e5561199c5af872bae5",
+          "H": "1d36e94635f9ef750a426441a7a6aa12b16376d36d3c9678fc637ba993169b8f",
+          "N": "58d68bc7f666d5d180ad8df934ddc4030eb9230a19be92c58e3c992cf2637de4"
+        },
+        "P": {
+          "plots": 9,
+          "sha256": "f0843ed6750b919893519b2a046942bb874c6d8560ab39dd13d87e0bfa5166c9",
+          "trees": 122
+        },
+        "P_seed": 3019222955,
+        "T_finetune": {
+          "plots": 4,
+          "sha256": "c6bbcea45dc66c15618e5effd92af616d5bf537bde8c5eb328d5881e6222d4d4",
+          "trees": 18
+        },
+        "T_pre": {
+          "plots": 18,
+          "sha256": "f4499c2243e2febe56e595717bff4402311a1ef45ba22a7a0f91e233519edde6",
+          "trees": 130
+        },
+        "held_SE": {
+          "plots": 1,
+          "sha256": "99ec63820b65196e20cd5dffbdd53cc098132757014631b0ba5fc2fc983965b9",
+          "trees": 7
+        }
+      },
+      "1": {
+        "L": {
+          "plots": 9,
+          "sha256": "8ae7bab12392a36ced728f2d26d9653c37337c32888a7ee7e938e567b3bc2a61",
+          "trees": 128
+        },
+        "L_checkpoints": {
+          "C": "407ee29e4292ac8f548916de8f368a900bceda418987c72f2c3409f00165f687",
+          "D": "973befb4626c9dc9bf72bc0f89eefbe70aca74390b5c324df271f95f8034141b",
+          "F": "a9e1a7c3b406df06cb33c5abfa91a310303bdbd06a9d0f4249c0d276569ff679",
+          "G": "be01e439874de79cf797d1ed00730017d007b8a9b3361e1c29342f955fd19b6b",
+          "H": "6420a3f9da6a3e97e75bf6425cbf30ebebc181da27eae5cecbd8beb3707b3641",
+          "N": "3608b1a535fbe73c71761619a16e443313778109018ff8ec2553786e4e6f16b2"
+        },
+        "P": {
+          "plots": 9,
+          "sha256": "8ae7bab12392a36ced728f2d26d9653c37337c32888a7ee7e938e567b3bc2a61",
+          "trees": 128
+        },
+        "P_seed": 2844129828,
+        "T_finetune": {
+          "plots": 4,
+          "sha256": "fbd09a5c0e7e7b994dce0fd2bfcf2b200e5e6313dcc2dbb1cdd1c1c95259a575",
+          "trees": 19
+        },
+        "T_pre": {
+          "plots": 18,
+          "sha256": "cad80a02dc637f042afe3cbeb9690b6203ea1efa8b98a21aee57510230841960",
+          "trees": 135
+        },
+        "held_SE": {
+          "plots": 1,
+          "sha256": "3223b2071dfc84db86a5f64139cb3989240c5e970ac273f79252d8e13a5a29c1",
+          "trees": 6
+        }
+      },
+      "2": {
+        "L": {
+          "plots": 9,
+          "sha256": "03288c37b25493de3dafe8cc98edc3fc5ba757ee429eb6b99fe2cc7c279dcaf4",
+          "trees": 129
+        },
+        "L_checkpoints": {
+          "C": "3e52897c0c59e3792afd62037a48ed87aa0eb8bbbf86ac56cfc4d833572d9daa",
+          "D": "08652f5591f870c87d5442f526298609c91cb21e8e9b14071cd1c446d84c4db6",
+          "F": "48a4aa27dd05a122e38e1e7f4ba59ccc9d563d33c4ff2e2f495c6f1f3c7a52cd",
+          "G": "e0ddc0fce8a533ad91d67a8b9e0c49321808b4967cff25787853e2cdef016b45",
+          "H": "5e1bbbcd149d552662ab1df084ca4377ea23594229b8103d0e03609be0f85a31",
+          "N": "1e33f1ef27463eee3895d25dfeac9ca332920a23f3fc807c41560a21427bd9bc"
+        },
+        "P": {
+          "plots": 9,
+          "sha256": "03288c37b25493de3dafe8cc98edc3fc5ba757ee429eb6b99fe2cc7c279dcaf4",
+          "trees": 129
+        },
+        "P_seed": 518178814,
+        "T_finetune": {
+          "plots": 4,
+          "sha256": "51a73406cdcacbd731ddc57fa7d7beba4d973298f7c94124b6fabc08ac5d05c8",
+          "trees": 20
+        },
+        "T_pre": {
+          "plots": 17,
+          "sha256": "700fbb0686290cfe31c6e3467e6f91268465f89467fa5c1fa2385983e4754220",
+          "trees": 135
+        },
+        "held_SE": {
+          "plots": 1,
+          "sha256": "be3dc74b01118d7e0833f29c7953f0dfbffa72241fbd6d934b262b9aca5c9a32",
+          "trees": 5
+        }
+      },
+      "3": {
+        "L": {
+          "plots": 9,
+          "sha256": "567a4d4cfb1b4784053167410b5ac1ba9ce06d5a8181c9d670bd519e7fb89fda",
+          "trees": 131
+        },
+        "L_checkpoints": {
+          "C": "0cb7fd1d8724bd90eef5d76cfdb4f5c8bd536cba184b5cf4b20cfdd1d77ea669",
+          "D": "4d5da1aa4c5391de09d695ea98e9564dd6a040ac91525e48a499e32f5eeb7596",
+          "F": "5ca81757fbaae22dc35fa4cae3f8e97553ad33bc7e3de8fb2e1921680be746ff",
+          "G": "89d964daab94bc82eb17b46f8f1631a12c6e2109ff2eed2c3f500f8748c092a2",
+          "H": "031c9913c0d343bf6d550cb235a6065194797232e23f4f67a603ac95e2469e15",
+          "N": "5923345866d4465727f5d62de12cdea0edbe5823b2ba93114f7db0e4c96fd5e7"
+        },
+        "P": {
+          "plots": 9,
+          "sha256": "567a4d4cfb1b4784053167410b5ac1ba9ce06d5a8181c9d670bd519e7fb89fda",
+          "trees": 131
+        },
+        "P_seed": 1806900743,
+        "T_finetune": {
+          "plots": 4,
+          "sha256": "16c764aac7be6fc2257b56ab5ef2ccf1c2dbb4e32e01318aa895684774f471fe",
+          "trees": 21
+        },
+        "T_pre": {
+          "plots": 18,
+          "sha256": "618faf4bb82085f933d3eccf5b2cc6cf8d2bd49e1dd2711e64c47dcef432f9dd",
+          "trees": 137
+        },
+        "held_SE": {
+          "plots": 1,
+          "sha256": "a6cba89ac4e09f8430ce7f9d9eac430bf0fb11fed29717ff9427b05840eb8dc8",
+          "trees": 4
+        }
+      },
+      "4": {
+        "L": {
+          "plots": 8,
+          "sha256": "f6ef5f9605a0d64b4f69e0e38e27898db303ac1b1da2a96d3203d4931df52a52",
+          "trees": 114
+        },
+        "L_checkpoints": {
+          "C": "86abc68a8846b32087a224906c38a94bc94527007f25b876fef795378bc66414",
+          "D": "6f57fb507042493ca6858edc6fe5e27203bb21cdb1dbff1b1d3ebf6e93c404e0",
+          "F": "350067db59299026081216400fd69671616f20ed5c588368310ce1075a65a5e4",
+          "G": "5fd24b2775f6a13f14636e3492c8b7043f5085b95715f82df16f16b0cee3f9cb",
+          "H": "3d21f81c5b87d98ed32a3cf3d8ac131c820de2f7fee472f48086b55b63904ee3",
+          "N": "14a97cc06b76edd1097635140d0fffdbd9627e3607094aeb83e86d1549de09c1"
+        },
+        "P": {
+          "plots": 8,
+          "sha256": "f6ef5f9605a0d64b4f69e0e38e27898db303ac1b1da2a96d3203d4931df52a52",
+          "trees": 114
+        },
+        "P_seed": 1218772059,
+        "T_finetune": {
+          "plots": 4,
+          "sha256": "c916ad54007d760d064044ddab01ac8e94120d650afe6084131ec460b1cc5235",
+          "trees": 22
+        },
+        "T_pre": {
+          "plots": 17,
+          "sha256": "9422bf6712b182f2f39283c8a4c5bd4a121807b6abfe85af986a183a78f6f9da",
+          "trees": 119
+        },
+        "held_SE": {
+          "plots": 1,
+          "sha256": "b37c03c7a233957fbff21cd421790286522a86275d6065fe66e3cb88c5f98c4c",
+          "trees": 3
+        }
+      },
+      "full": {
+        "P": {
+          "plots": 11,
+          "sha256": "abd07319e7fefb7d0c3b44464608f2a688865271ceb918f62a6721f102c17f33",
+          "trees": 156
+        },
+        "P_seed": 406614556,
+        "T_finetune": {
+          "plots": 5,
+          "sha256": "ef88c54eca0f7360b1c864312595014ac1926e95c641c3e959906a61f5be11b7",
+          "trees": 25
+        },
+        "T_pre": {
+          "plots": 22,
+          "sha256": "c6871645746498f9e470b67cd6c5ace4ab07f4c449b25905bbace074188c691d",
+          "trees": 164
+        },
+        "held_SE": {
+          "plots": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trees": 0
+        }
+      }
+    }
+  },
+  "FI_Cv2": {
+    "origin": "Registered Finnish training offsets. The regenerated M29 kernel serves as a separate check.",
+    "training_trees": 131,
+    "training_record_sha256": "00586b4301b59973c6eeab676370b1ac25d81a3914b5e6ad8a607c464ff521dd",
+    "kernel_entries": 101,
+    "kernel_float64_little_endian_sha256": "1ae934073af4e3add2acfb44ae8722748d1f1b0695dbcf4769b72d1276f48139"
+  },
+  "NO5": {
+    "source": "Official v2 Norwegian training trees",
+    "unique_trees": 33,
+    "fit_roles": 132,
+    "grid_roles": 4092,
+    "scored_roles_used_in_fit": 3376,
+    "predictor": "Mean log(1 + count) over middle levels",
+    "target": "One fitted residual coefficient per tree",
+    "membership": "Exclude block K for fit K. Parent inputs for each calibration tree also exclude its own block.",
+    "aggregation": "Clip each fitted change independently and average all five changes for deployment. A held-out block uses only its own excluded-block fit.",
+    "models_json_sha256": "323c414eb3f5efa85e27601c223ec2c4354236c22fda1497b92f8691ddc58682",
+    "audit_json_sha256": "a4debcdc0589dcdbf9de833f43c81f54c313b8b9a76dc6fce812527b3af2a0fb",
+    "fits": [
+      {
+        "omitted_block": 0,
+        "trees": 26,
+        "groups": 13,
+        "levels": 805,
+        "fit_levels": 663
+      },
+      {
+        "omitted_block": 1,
+        "trees": 26,
+        "groups": 13,
+        "levels": 806,
+        "fit_levels": 666
+      },
+      {
+        "omitted_block": 2,
+        "trees": 26,
+        "groups": 12,
+        "levels": 785,
+        "fit_levels": 645
+      },
+      {
+        "omitted_block": 3,
+        "trees": 27,
+        "groups": 13,
+        "levels": 849,
+        "fit_levels": 702
+      },
+      {
+        "omitted_block": 4,
+        "trees": 27,
+        "groups": 13,
+        "levels": 847,
+        "fit_levels": 700
+      }
+    ]
+  }
+}

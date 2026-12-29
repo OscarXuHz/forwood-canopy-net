@@ -1,8 +1,8 @@
 # Canopy Net for FOR-wood v2
 
-Our entry for the FOR-wood whorl detection and stem estimation challenge. The current version is **Canopy Fusion C6**. See [c6/README.md](c6/README.md) for the source, the method and a one-command reproduction.
+Our entry for the FOR-wood whorl detection and stem estimation challenge. The current version is **Canopy Fusion W29**. See [w29/README.md](w29/README.md) for the source, the method and reproduction instructions.
 
-Earlier versions stay in place for reference: v1 in the repository root, then [v2](v2), [v3](v3) and [v4](v4). The text below describes v1.
+Earlier versions stay in place for reference: v1 in the repository root, then [v2](v2), [v3](v3), [v4](v4) and [Canopy Fusion C6](c6). The text below describes v1.
 
 ---
 
