@@ -1,0 +1,5 @@
+# Development and AI assistance
+
+OpenAI Codex assisted with the design and implementation of the independent stem estimator, geometric diagnostics, training-only comparisons, tests of alternative whorl methods, review of failure cases, reproducibility checks and documentation. Google Gemini contributed research ideas, critiques and proposed implementations during development. The team checked proposals against the training data before selecting the final method. No generative service runs as part of the released numerical pipeline.
+
+The inherited [W29 disclosure](w29/AI.md) records contributions to earlier versions, including those of Claude and Gemini. It also describes the team's prior exposure to competition feedback and its influence on the research agenda. That history remains relevant. For the W30 comparison, we chose the fixed blend using grouped training experiments. We used no platform score, platform image, test reference or tree-specific correction in the selection or calibration of this update.

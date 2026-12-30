@@ -1,0 +1,129 @@
+Canopy Fusion W29
+Whorl detection and stem diameter estimation from individual tree point clouds
+
+What changes in W29
+
+The whorl table is copied byte for byte from a new M29 run. W2 estimates whorls in Finland, BD in Norway and V2 in Sweden. W29 replaces the stem calculation. It starts with four equally weighted diameter profiles, adjusts them for local support in Finland and Sweden, adds two further corrections in Finland and uses a separate five-model calibration in Norway. The final M29 stem mixture and its S1 member contribute no direct term to the W29 diameter. The parent reconstruction still computes and verifies both.
+
+The separate five-block stem evaluation on 189 training trees gave a pooled root mean square error of 8.827325 mm for W29, 9.361537 mm for the four-profile mean and 9.343010 mm for Cv2. W29 had lower error in all five blocks against both controls. The evaluation used 3,638 scored heights across 27 groups. Each of the two independent runs fitted 15 combinations of block and country. Both produced the same estimates on 5,334 grid rows per method. We checked all 122 evaluation files before scoring once. Removing any one group left an improvement of at least 0.487780 mm over the four-profile mean and 0.416835 mm over Cv2. The check passed the prespecified rule. It did not compare W29 directly with the complete M29 stem mixture. The original groups had already informed development, so performance on new sites remains uncertain.
+
+Inputs and development history
+
+We used the official FOR-wood v2 data (Lundberg et al., 2026, Zenodo record 24083541). The 189 training trees form 27 groups in five blocks. Finland contributes 131 trees in six groups, Norway 33 in sixteen and Sweden 25 in five. Some plot identifiers are spatial proxies. The Swedish training set includes 1,264 reference whorls. Only training data enter model fitting. The workflow uses unlabelled target scans for prediction and checks. Identifiers align files, determine the source and training group, and supply reproducible seeds for inherited geometric sampling. Every tree from a source follows the same rule.
+
+We first saw the platform's summary plots after our first submission. The plots show reference values for some test trees. The first review prompted a general safeguard for weak lower-stem tracking. We fitted its thresholds and fallback priors on training trees alone and applied it uniformly to Finnish and Swedish scans. It changed the diameters of two scans when introduced. Later plots influenced the order in which we investigated competing stems and upper-stem errors. Leaderboard positions affected how we allocated research time. We used no platform score, reference value shown in a plot or test label to fit models, tune parameters, select models, set ensemble weights or make tree-specific changes.
+
+Stem inputs and units
+
+For each scan, H is the maximum original point height in metres. The grid z contains 0.6 m, 1.3 m and every integer from 2 m through ceil(H) + 2 m. The grid retains its full tail, even where one model returns zero. Original point order and the unrounded H are preserved at the input. We use double precision throughout the fusion. R7 denotes formatting in metres to seven decimal places and reading the result back as a number.
+
+C3 is the shared diameter profile called D in the parent implementation. The geometric profile includes a Norwegian residual correction and the lower-stem safeguard. The stacked profile combines geometric, ridge and neural estimates with fixed weights for each source. C3 applies R7 to the sum of 80% of the seven-place geometric estimate and 20% of the stacked estimate.
+
+Cv2 is the C v2 correction of D. For Finland and Sweden it follows an independent axis, estimates local diameters and uses six quality-weighted deviations from D. Smoothing uses the empirical offset distribution of Finnish training heights or a 0.30 m half-width window in Sweden. Two fixed six-term regressions correct positive diameters. For Norway a separate sparse tracker fits the radial distribution around a moving axis. Four standardized features and an intercept predict a proportional adjustment. It requires at least ten supporting levels and a fitted background fraction at most 0.7. Each change is limited to 8 percent of D. The deployment uses the original fitted coefficients and R7.
+
+For Finland the W29 stem stage uses the fixed 101-entry height-offset kernel registered from the Finnish training data. It re-evaluates Cv2 with that kernel and the parent coefficients. Separately, the parent reconstructs an offset kernel from training heights. The stem stage uses the same track to check the reconstructed parent C column against that second kernel. It always uses the registered kernel for the Finnish W29 column, irrespective of any differences. Norway and Sweden use the parent C column directly.
+
+S3 uses the same cylinder trace and radial counts as D. Its joint estimate balances node precision against contrasts between heights separated by 1, 2, 4 and 8 grid steps. Unusually large local deviations from linear interpolation reduce the influence of a node. The fitted coefficients are the fixed mean of five training-side fits. The change is limited to 13 mm in either direction.
+
+X2 uses the raw Whorl1 marginal, five-centimetre hit and remaining-support probabilities at eligible Finnish heights. Its 13 features describe local concentration, surviving event mass and spacing. A ridge projection removes variation explained by height and diameter. Six robust ridge updates estimate residual corrections capped at 7.5 mm. Eligibility requires a positive D value at 6 m or higher and at least 0.50 m below the scan maximum. Other positions and countries retain D. This signal comes from the raw Whorl1 outputs, independently of the final whorl table.
+
+At each height form the row mean m of C3, Cv2, S3 and X2 in that order. Each column enters at its seven-decimal metre boundary. Compute the mean in a contiguous four-column array. Outside Finland, X2 equals C3 and still occupies its own column. Keep the unrounded mean for Finland and Sweden. Norway starts from R7(m).
+
+Finland and Sweden
+
+Let q be local support. At heights below H, take a Gaussian-weighted average of the v4 cylinder track's validity flag times its quality clipped to [0, 1]. Normalize the weights over all track heights using a standard deviation of 0.38 m. The nine-column track starts at 0.4 m and advances by 0.25 m below H. Set q to zero at and above H.
+
+Let y be the row mean converted to millimetres. Let r be the linear interpolation of the two adjacent y values at the current height minus the current y. Use the actual grid spacings. Set r to zero at the first two heights and the last height, when either neighbour is nonpositive, or when the upper neighbour reaches or exceeds H. Define clip(x, a, b) as truncation to [a, b]. The two adjustments in millimetres are
+
+  smooth = 5 (1 - q) tanh(r / 10)
+  contrast = clip(0.5 q (Cv2 - C3) + 0.25 (X2 - C3), -8, 8)
+
+The profile differences inside contrast are in millimetres. Only contrast has the 8 mm cap. For positive m below H, set B = R7(max(0, m + (smooth + contrast) / 1000)). Else set B = R7(m). Sweden returns B. Finland continues with S2 and the angular measurement.
+
+Finland, step 1. Tapering the S2 weight
+
+S2 localizes the axis by reflected point density. It collects radial evidence in 32 sectors and evaluates 80 diameter hypotheses at each height. A two-dimensional convolutional network and a vertical network estimate a diameter profile. Each outer training set supplied three models, with seeds 1228021, 1228022 and 1228023 and 410 updates each. We average the three outputs within each fold before monotone projection and interpolation, average the five resulting diameter profiles in double precision and take the complete D grid. Preserve its double-precision values until fusion.
+
+For a positive S2 profile let E be the smaller of H and the midpoint between its last positive grid height and first zero grid height. The S2 weight is 0.15 times clip((E - z) / 7, 0, 1). It is constant more than seven metres below E and fades linearly to zero. At heights below H where B and S2 are positive, compute
+
+  F = R7(max(0, B + weight times clip(S2 - B, -0.030, 0.030))).
+
+All terms inside this expression are in metres. The maximal absolute contribution before rounding is 4.5 mm. Else retain B, including when S2 is zero throughout. The S2 endpoint affects only this weight.
+
+Finland, step 2. Angular correction
+
+Skip the angular step for fewer than 36 points or H below 10.5 m. At integer heights from 10 m through floor(H - 0.5) m, use an independent fitted axis. The geometric sampler starts each scan with seed 12272026. Work in a plane normal to the local axis. Retain points within 0.50 m along the axis and 37 mm of the initial tapered radius, using at most 4,800 points. The initial weights are 1 / (cell count + 2) in 32 azimuth sectors by six axial bands. Fit circular and oval sections with robust reweighting, allowing the centre to bend. The oval model adds sine and cosine terms of twice the azimuth. Reject weak or implausible fits.
+
+Compare the fitted oval diameter to the bent circular diameter and to a diameter measured about the fixed initial centre with the oval fit's weights. Clip each signed difference (oval minus comparator) to ±15 mm. Average the two differences and multiply by 0.25 times the oval quality, provided bent-fit quality is positive. Quality accounts for effective mass, occupied sectors and residual scatter. Otherwise use zero. Round the resulting change to six decimal places in millimetres. Its absolute bound is 3.75 mm. Add it to positive F after converting to metres, floor at zero and apply R7. Outside the angular grid the change is zero. This step can operate above the last positive S2 height.
+
+Norway. Five calibrations (NO5)
+
+Let M = R7(m). Fit an independent axis with seed 12272026, counting near-surface returns on 0.2 m levels. Use lower levels from 1.3 m up to but excluding 0.35 H as anchors. Use middle levels from 0.35 H up to but excluding 0.60 H for the predictor x, the mean of log(1 + count). Retain M if the cloud contains fewer than 36 points or either segment has fewer than six levels.
+
+Interpolate M at the lower anchors, floor each value at 0.030 m and take their median A. At every grid height set u = min(1, M / A). Each of five training fits supplies a centre, scale, intercept and slope. Compute separately for each fit
+
+  v = clip((x - centre) / scale, -3, 3)
+  d = clip(intercept + slope times v, -12, 12)              in mm
+  change = clip(u times d / 1000, -0.08 M, 0.08 M)         in metres.
+
+Return R7(M + mean of the five changes). Both caps apply before averaging. A zero M stays zero. The Norway branch uses neither the smoothing step nor the Finnish S2 and angular corrections.
+
+For fit K, exclude block K. The four profiles for each calibration tree also exclude that tree's own block J. Project its reference-minus-M residuals in millimetres onto u by least squares across its scored heights, yielding one scalar per tree. Standardize x with the training mean and population standard deviation plus 1e-9 and clip to ±3. Regress the scalar on a constant and this predictor with equal tree weight, adding the number of trees to both diagonal entries of the normal matrix. The five fits use 26, 26, 26, 27 and 27 training trees. Their 132 roles come from 33 Norwegian trees. The five-fit average is for deployment only. A held-out block requires its own excluded-block fit.
+
+Additional parent calculation for reproducibility
+
+S1 estimates an entire diameter profile separately for each of five training memberships. The six candidate profiles are the fold-specific C3, Upper, Target, Stem1 S, Stem2 L and B. Nonnegative weights summing to one were learned within each outer training set and shrunk toward C3 using variability among four inner blocks. We reconstruct every member with positive weight from the matching fold. The five completed profiles receive equal weight. The deployment computes their sum with math.fsum and divides by five at each height.
+
+The parent verifies the earlier six-profile mixture with weight 0.5 for D and 0.1 each for S1, S2, S3, X2 and the parent C column. It uses math.fsum in that order and formats the result to seven decimal places in metres. W29 uses the individual inputs described above for its own stem table.
+
+Whorl reconstruction inherited from M29
+
+Shared signals and the Swedish transfer model
+
+We estimate a smooth stem axis and bark surface, trace individual shoots across radial layers and project their attachment heights through short visibility gaps. Compact stubs and coherent traces with weak bark coverage have distinct geometric checks. Suppression in height and azimuth limits duplicate shoots. Modes of the weighted attachment heights propose whorls. Each accepted shoot can contribute to at most one of these proposals.
+
+We add directional support along eight inclinations in six radial bands. The resulting 423 features at each centimetre describe the scan geometry and its quality. We use within-scan scaling for relative measurements and retain six absolute channels. The six channels encode height, distance from the top, radius, stem support, overall height scale and return density. No tree, plot or country indicator enters the transfer network.
+
+A 48-channel temporal network uses residual convolutions of width five with dilations 1, 2, 4, 8, 16, 32, 64 and 1. Its main head estimates whether a whorl is within five centimetres. Three auxiliary heads describe proximity to a whorl, presence within ten centimetres and support below the upper scoring limit. Binary cross entropy weights are 1, 0.46, 0.19 and 0.12. Each training step uses five windows of 448 centimetres, downweighting the first and last 60 positions. Half the samples in expectation receive a subcell translation and a random height scale between 0.92 and 1.08.
+
+For each seed, 122824, 122825 and 122826, we train for 900 AdamW updates on Finnish and Norwegian trees, drawing the two countries with probabilities 0.72 and 0.28 and then drawing a tree uniformly within the country. We reset the optimizer and fine-tune all layers for 320 updates using only Swedish training trees. Peak learning rates are 0.0022 and 0.00165. For a network initialized with seed s, the pretraining sampler and optimizer stage use seed s + 100 and the Swedish stage uses s + 200. Each stage uses an 8% warmup followed by cosine decay. We use all three final fine-tuned checkpoints and average their probability vectors in double precision.
+
+Inputs to the whorl estimators
+
+L uses six sequence detectors named C, D, F, G, H and N. Each family has five networks, each trained on four whole blocks of Finnish and Swedish trees. During deployment we average the five curves within a family, cast the family mean to single precision and average the six families in double precision. The source contains the numeric tensors of those 30 networks. The H and N families average the original scan and two deterministically thinned and transformed scans, mapping heights back to the original grid.
+
+P uses 183 channels of directional point projections and stem geometry. Its temporal network has width 32 and seven dilated blocks. The model uses training-only means and standard deviations for each membership. We refit P on all 156 Finnish and Swedish training trees and on each four-block training subset. Each fit takes 1,600 updates using batches of five 512-cell windows. The seed is derived from the training membership. The full P seed is 406614556. The model outputs a five-centimetre hit probability, a proximity signal and an estimate of support below the upper scoring limit. We use the first output.
+
+The following calibration describes the reconstructed C8 baseline. For Swedish calibration we hold out each of the five original blocks in turn, excluding the entire block in all three countries. Each Swedish tree contributes one held-out probability curve. L uses only the networks that excluded that block. P and T use the corresponding four-block fits. We fit the type A logistic correction to these 25 held-out curves with equal tree weight. The fit uses cells up to five centimetres above the last training annotation, the original logit as an offset, 22 features and a ridge penalty of 0.0021 with an unpenalized intercept. The seven upper-height scenarios are quantiles of the training ratios of the last annotated whorl height to the grid height. At deployment T first learns from all 164 Finnish and Norwegian trees and then uses all 25 Swedish training trees. X is the equal-weight mean of L, P and T. To preserve the original floating-point operations, we first average L and P, double this average, add T and divide by three. The existing K decoder calibrates log odds, recovers an approximate event intensity, integrates over possible total counts and upper heights, and searches for a set of positions at least ten centimetres apart under an expected F1 objective. M29 passes the uncalibrated X probabilities to V2.
+
+Finland. W2 gives equal weight to L, P, the Finnish renewal model Whorl1 and a Finnish transfer model. For each of seeds 122824, 122825 and 122826, the team trained the 423-feature network for 900 steps on 33 Norwegian and 25 Swedish trees, choosing either country with probability 0.5. After resetting the optimizer, training continued for 640 steps on 131 Finnish trees. W2 averages the three final probability vectors in double precision. The deployment adds L, P, Whorl1 and this average in that order, then multiplies by 0.25. The type A decoder uses the mean of five training-side calibrations from 524 inner held-out curves. We rebuild the X1 interface for its three shared components and check their equality with the corresponding C8 arrays. The separate X1 voxel predictor does not enter W2.
+
+Norway. We retain BD for every scan. Six logistic models on full and thinned scans contribute a weighted average. The score averages that result with the mean of three convolutional networks. Calibration and a discrete expected-F1 decision with a minimum separation of 11 cm yield the original C8 positions. We check each row and keep its original bytes.
+
+Sweden. V2 follows the directions of candidate shoots from the existing radial traces. Every 3.5 cm it recentres a cross-section normal to the direction. The 43 features describe visible thickness, continuity, angular support and agreement between attachment heights. We project out variation explained by the existing X calibration features, standardize the residuals and clip them to four standard units. An additional logistic fit with ridge penalty 0.0518 adjusts the original calibrated log odds by at most 0.8. It used the 25 Swedish training trees, their held-out X probabilities and their training annotations, with equal weight per tree. The original decision rule operates on the adjusted probabilities without another calibration. Visible traces can be incomplete or spurious under occlusion.
+
+Whorl heights are in metres on the centimetre grid. The W29 packager retains the entire reconstructed branch_references.csv, including ordering and numbering.
+
+Evidence from development
+
+The W29 rules were explored on the original five training blocks. In each ordered pair (K, J), the base fits omitted both blocks and the comparison scored J. Each scored tree occurs four times across 20 pairs. The 21,336 grid records include 14,552 scored records for 3,638 distinct tree heights. We pooled squared diameter errors within each pair, took the root mean square error (RMSE) there and averaged those 20 RMSEs equally. The four-profile mean gave 9.716500 mm, the reconstructed Cv2 alone 9.904034 mm and the full exploratory rule 9.103379 mm. These comparisons helped shape the method. They use a different training, calibration and aggregation protocol from deployment and the separate outer check. They cannot establish a gain over M29.
+
+Grouped check by country
+
+Finland contributed 2463 heights with W29 RMSE of 8.656530 mm. Norway contributed 844 heights with W29 RMSE of 10.282834 mm. Sweden contributed 331 heights with W29 RMSE of 5.405346 mm. Verification.json reports all three methods by country and block.
+
+Earlier M29 comparison with corrected C8
+
+The local scorer matches heights one to one within five centimetres and ignores predictions more than five centimetres above the highest reference. It allows a match within five centimetres below the first reference. A strict lower cutoff could change that convention. We averaged F1 across trees within each country and compared with the same held-out equidistant reference. Skill is the excess over that reference divided by one minus the reference. Each country has equal weight.
+
+The comparison used the original five whole-group blocks and previously frozen out-of-fold predictions. It covered 189 trees, 27 groups and 5,334 stem grid rows. Of these, 3,638 heights could be scored against the interpolated references. Two blank reference diameters were omitted. M29 passed both fixed checks on 29 December 2026. These estimates reuse development groups and do not predict leaderboard performance.
+
+Pooled stem RMSE was 9.452737 mm for C8 and 9.359630 mm for M29. The reduction was 0.093107 mm. Removing FI-2, the largest contributing group, left a reduction of 0.033362 mm. The paired 95% interval for the reduction was [−0.086927, 0.257388] mm. RMSE improved from 9.0970 to 8.8896 mm in Finland and increased from 11.4225 to 11.5451 mm in Norway and from 5.7971 to 5.9106 mm in Sweden.
+
+Mean tree F1 changed from 0.831377 to 0.836013 in Finland and from 0.825438 to 0.830170 in Sweden. Norway stayed at 0.455383. Equal-country Skill rose from 0.496598 to 0.502565. Removing FI-7, the largest contributing group, left a gain of 0.004831. The paired 95% interval for the full gain was [−0.002362, 0.013932].
+
+For these two intervals the team drew 20,000 paired whole-group bootstrap samples within countries using PCG64 seed 122908. The whorl comparison resampled the equidistant reference with the predictions. Both intervals include zero. They describe variation with group composition conditional on the fixed predictions. They omit uncertainty from repeated comparisons, inherited choices, retraining and transfer to new sites. HISTORY.md lists the alternatives, priority rules and later amendments. Risk.md reports an earlier Swedish transfer sensitivity check.
+
+Reproduction
+
+Run the local workflow in README.md. It refits the specified parent components, uses the remaining supplied training parameters and constructs one fixed prediction. Checksums of earlier products serve only as identity checks. The comparison program checks reproducibility without scoring the predictions. HISTORY.md describes the fits and the separate grouped comparison. AI.md and LICENSE.md record assistance, provenance, data attribution and software terms.

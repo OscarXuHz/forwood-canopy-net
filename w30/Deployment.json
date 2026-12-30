@@ -1,0 +1,61 @@
+{
+ "bytes": 26247,
+ "candidate": "09d8359c3db790540fb9ba5d6a4af861f7cea7b0980e9b6f98d31587a4ba4a21",
+ "changed_stem_rows": {
+  "FI": 1142,
+  "NO": 190,
+  "SE": 207
+ },
+ "dataset": "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461",
+ "digits": 7,
+ "features": "6929259a3cb49bf9000324071eba8d0bec70ba54343bf3a73a1aab85fc42b528",
+ "grid_sha256": "f27f5115509f8416fbe96e6ec7b8e96f2d36d52fcca74dfe19a906ef9b39bb9e",
+ "implementation": "25b51a780cdf84800f956c8c46c13bd49805514d8ec6ca9dd9193306cc338a17",
+ "parameters": "1acb75fa78f55063d949e0e24534ab975914ad1c4b14f018a2028cda589797af",
+ "parent": "2891445162c993f2d4a45f63f1b6db2d9ded7fbffceed1d276f271cfd88ceeb7",
+ "parent_inventory": "c0d28c6230e2d1bacdbfcb56391c4b11398a3ff5c79597607c5a0c20a95575dc",
+ "replay": {
+  "changed": {
+   "FI": 1142,
+   "NO": 190,
+   "SE": 207
+  },
+  "coefficients": "c59d6a4135267203da96e2ad7e8f7e9d95e4b9204ab4fa108d3779e6fd7c52c7",
+  "feature_values": 46143,
+  "independent": "ebe4ec9193aad8272835ed89bda59392191b86903b0c6b1f65b2d82f53b670a4",
+  "levels": 1709
+ },
+ "roster": "6d061c05d360d329c51f9c4bdc4923b5983208f74497cefe50f148332f0acdd7",
+ "stem_rows": {
+  "FI": 1278,
+  "NO": 211,
+  "SE": 220
+ },
+ "tables": {
+  "branch_references.csv": {
+   "bytes": 63127,
+   "rows": 3157,
+   "sha256": "5484e1b9a3b9da3a577f5426468e0cdf6d5c842d8521d791db0fb5a9c4bf6f2a"
+  },
+  "stem_references.csv": {
+   "bytes": 43562,
+   "rows": 1709,
+   "sha256": "5452c4131d422d3353fc208cffa62c4ade573ae27664da469ac22691e62eb65f"
+  }
+ },
+ "training": "df7bf72f31ce2c732ee07204a85ff5005709bab7e5d5106891ee3a7ca9600617",
+ "trees": {
+  "FI": 45,
+  "NO": 7,
+  "SE": 12
+ },
+ "weights": [
+  9,
+  1
+ ],
+ "whorl_rows": {
+  "FI": 1683,
+  "NO": 750,
+  "SE": 724
+ }
+}

@@ -1,0 +1,24 @@
+Canopy Fusion W30
+Whorl detection and stem diameter estimation for FOR-wood v2
+
+The output keeps the W29 whorl heights in Finland, Norway and Sweden. It changes the stem diameter at each evaluation height by combining the W29 estimate with a separate estimate S from the original scan. W29 and S use the unmodified competition inputs. Neither branch needs an external training set or a remote service at inference time.
+
+Whorl detection and the parent diameter
+
+Each run rebuilds the full parent workflow described in w29/Method.txt, including the country-specific whorl estimators and the W29 stem mixture. The new code verifies the reproduced W29 archive, holds its complete branch_references.csv byte sequence fixed and reads the seven-decimal diameters from that run. We tested other whorl estimators during development. None met the full replacement rule. W30 applies no further selection, relocation, insertion or suppression to the whorls.
+
+Independent stem estimate
+
+S uses the original point order and metric coordinates. Within each tree, we stably sort the indices by height and follow the stem through a sequence of cross-sections spaced 0.25 m apart. The tracker estimates a smooth centreline and its local tangents. At each requested height we estimate a diameter from nearby points. Angular coverage, the reliability of the fit and the proximity of supported sections determine how much weight the local measurement receives relative to a smooth height profile. An upper-stem check can lower the estimate where point support is weak.
+
+The input features for calibration use single precision. We interpolate the measured training diameters between available reference heights on the evaluation grid, leaving unsupported targets out of the fit. We fit a regularized residual model with plot balancing and robust reweighting. Whole-plot holdouts determine the correction strength. Local confidence limits the predicted change. We use weighted pooling of adjacent diameter values that violate a decreasing profile, then restore part of the high-confidence local variation. A separate lower-stem correction uses crown extent and the change in reciprocal diameter for Norwegian heights up to 3 m.
+
+For Norway, an additional measurement uses points in opposing angular sectors in two regions outside the 4 to 9 m target interval. The lower region begins at 1.15 m and comprises six bands of width 0.45 m. The upper region begins at 9.15 m and comprises ten such bands. The estimator discounts noisy or conflicting measurements. We add the remaining signed correction only at live grid heights from 4 to 9 m inclusive. This measurement does not enter the learned calibration. The local join can introduce a small diameter increase. Angular sampling also makes the estimator sensitive to orientation, so inference uses the supplied orientation.
+
+Composition and reproducibility
+
+We fit S on the 189 official training trees across 27 plots for deployment. The estimator initializes its geometric sampling stream with 7163 for each tree. The interface receives 5611 as the fit seed. The deterministic fit makes no random draws from that seed. We verify the raw bytes and ordered coordinates of every inference scan against the fresh parent run. The new estimator uses no W29 diameter as a feature.
+
+For every row, the final diameter in metres is Python round(0.9 * W29 + 0.1 * S, 7), evaluated with double-precision operands. The grid starts at 0.6 m and 1.3 m and continues at integer heights from 2 m through the ceiling of the maximum scan height plus 2 m. S returns zero at and above that maximum. The same blend applies to the nonzero Swedish parent predictions that can occur there. Tree order, heights and units follow W29. We use identifiers to match scans and recover the official source and plot conventions. There are no per-tree prediction rules.
+
+See HISTORY.md for the grouped comparisons and their limitations, AI.md for assistance and prior development context, and README.md for the reconstruction and verification commands.

@@ -1,0 +1,138 @@
+{
+ "fi/params.npz": [
+  "@core/fi/params.npz",
+  "107a07d8c3c6c2e3ae03fda9ccad197bcfea9743e640f6c6e77689cf86853acb"
+ ],
+ "fi/renewal.so": [
+  "lib/renewal.so",
+  "b34edeffdbf4a04e1a7f2c70bc524fe7ffe770d28a47ca085ca78fd385a2611e"
+ ],
+ "fi/weights.pt": [
+  "@core/fi/weights.pt",
+  "806af83d684b2183c91145ab89679e24134641ad6a70b6492d71ef43ee2aa15d"
+ ],
+ "layer/P.npz": [
+  "P/-1.npz",
+  "324c3f0cad3b5a3bd6e7cf06c6aa0914b35b03977eecf63fccd82b2d60838bea"
+ ],
+ "layer/checkpoints/C0.npz": [
+  "@core/layer/checkpoints/C0.npz",
+  "13656d951d08b53331f7566d6fbf1a0da93265140c88b111521670cfea7bfd5d"
+ ],
+ "layer/checkpoints/C1.npz": [
+  "@core/layer/checkpoints/C1.npz",
+  "407ee29e4292ac8f548916de8f368a900bceda418987c72f2c3409f00165f687"
+ ],
+ "layer/checkpoints/C2.npz": [
+  "@core/layer/checkpoints/C2.npz",
+  "3e52897c0c59e3792afd62037a48ed87aa0eb8bbbf86ac56cfc4d833572d9daa"
+ ],
+ "layer/checkpoints/C3.npz": [
+  "@core/layer/checkpoints/C3.npz",
+  "0cb7fd1d8724bd90eef5d76cfdb4f5c8bd536cba184b5cf4b20cfdd1d77ea669"
+ ],
+ "layer/checkpoints/C4.npz": [
+  "@core/layer/checkpoints/C4.npz",
+  "86abc68a8846b32087a224906c38a94bc94527007f25b876fef795378bc66414"
+ ],
+ "layer/checkpoints/D0.npz": [
+  "@core/layer/checkpoints/D0.npz",
+  "3f510920e092c83286cf6269828e4085c92e24e2e0dbf7e203c89737ed30c16e"
+ ],
+ "layer/checkpoints/D1.npz": [
+  "@core/layer/checkpoints/D1.npz",
+  "973befb4626c9dc9bf72bc0f89eefbe70aca74390b5c324df271f95f8034141b"
+ ],
+ "layer/checkpoints/D2.npz": [
+  "@core/layer/checkpoints/D2.npz",
+  "08652f5591f870c87d5442f526298609c91cb21e8e9b14071cd1c446d84c4db6"
+ ],
+ "layer/checkpoints/D3.npz": [
+  "@core/layer/checkpoints/D3.npz",
+  "4d5da1aa4c5391de09d695ea98e9564dd6a040ac91525e48a499e32f5eeb7596"
+ ],
+ "layer/checkpoints/D4.npz": [
+  "@core/layer/checkpoints/D4.npz",
+  "6f57fb507042493ca6858edc6fe5e27203bb21cdb1dbff1b1d3ebf6e93c404e0"
+ ],
+ "layer/checkpoints/F0.npz": [
+  "@core/layer/checkpoints/F0.npz",
+  "c260bd57d6c6e83110462c3fc82c9ff28c6cd43ea2016534bcb18a9e0879e2ec"
+ ],
+ "layer/checkpoints/F1.npz": [
+  "@core/layer/checkpoints/F1.npz",
+  "a9e1a7c3b406df06cb33c5abfa91a310303bdbd06a9d0f4249c0d276569ff679"
+ ],
+ "layer/checkpoints/F2.npz": [
+  "@core/layer/checkpoints/F2.npz",
+  "48a4aa27dd05a122e38e1e7f4ba59ccc9d563d33c4ff2e2f495c6f1f3c7a52cd"
+ ],
+ "layer/checkpoints/F3.npz": [
+  "@core/layer/checkpoints/F3.npz",
+  "5ca81757fbaae22dc35fa4cae3f8e97553ad33bc7e3de8fb2e1921680be746ff"
+ ],
+ "layer/checkpoints/F4.npz": [
+  "@core/layer/checkpoints/F4.npz",
+  "350067db59299026081216400fd69671616f20ed5c588368310ce1075a65a5e4"
+ ],
+ "layer/checkpoints/G0.npz": [
+  "@core/layer/checkpoints/G0.npz",
+  "7511a7bda236cf22494898be2d705c6905e2188859ee6e5561199c5af872bae5"
+ ],
+ "layer/checkpoints/G1.npz": [
+  "@core/layer/checkpoints/G1.npz",
+  "be01e439874de79cf797d1ed00730017d007b8a9b3361e1c29342f955fd19b6b"
+ ],
+ "layer/checkpoints/G2.npz": [
+  "@core/layer/checkpoints/G2.npz",
+  "e0ddc0fce8a533ad91d67a8b9e0c49321808b4967cff25787853e2cdef016b45"
+ ],
+ "layer/checkpoints/G3.npz": [
+  "@core/layer/checkpoints/G3.npz",
+  "89d964daab94bc82eb17b46f8f1631a12c6e2109ff2eed2c3f500f8748c092a2"
+ ],
+ "layer/checkpoints/G4.npz": [
+  "@core/layer/checkpoints/G4.npz",
+  "5fd24b2775f6a13f14636e3492c8b7043f5085b95715f82df16f16b0cee3f9cb"
+ ],
+ "layer/checkpoints/H0.npz": [
+  "@core/layer/checkpoints/H0.npz",
+  "1d36e94635f9ef750a426441a7a6aa12b16376d36d3c9678fc637ba993169b8f"
+ ],
+ "layer/checkpoints/H1.npz": [
+  "@core/layer/checkpoints/H1.npz",
+  "6420a3f9da6a3e97e75bf6425cbf30ebebc181da27eae5cecbd8beb3707b3641"
+ ],
+ "layer/checkpoints/H2.npz": [
+  "@core/layer/checkpoints/H2.npz",
+  "5e1bbbcd149d552662ab1df084ca4377ea23594229b8103d0e03609be0f85a31"
+ ],
+ "layer/checkpoints/H3.npz": [
+  "@core/layer/checkpoints/H3.npz",
+  "031c9913c0d343bf6d550cb235a6065194797232e23f4f67a603ac95e2469e15"
+ ],
+ "layer/checkpoints/H4.npz": [
+  "@core/layer/checkpoints/H4.npz",
+  "3d21f81c5b87d98ed32a3cf3d8ac131c820de2f7fee472f48086b55b63904ee3"
+ ],
+ "layer/checkpoints/N0.npz": [
+  "@core/layer/checkpoints/N0.npz",
+  "58d68bc7f666d5d180ad8df934ddc4030eb9230a19be92c58e3c992cf2637de4"
+ ],
+ "layer/checkpoints/N1.npz": [
+  "@core/layer/checkpoints/N1.npz",
+  "3608b1a535fbe73c71761619a16e443313778109018ff8ec2553786e4e6f16b2"
+ ],
+ "layer/checkpoints/N2.npz": [
+  "@core/layer/checkpoints/N2.npz",
+  "1e33f1ef27463eee3895d25dfeac9ca332920a23f3fc807c41560a21427bd9bc"
+ ],
+ "layer/checkpoints/N3.npz": [
+  "@core/layer/checkpoints/N3.npz",
+  "5923345866d4465727f5d62de12cdea0edbe5823b2ba93114f7db0e4c96fd5e7"
+ ],
+ "layer/checkpoints/N4.npz": [
+  "@core/layer/checkpoints/N4.npz",
+  "14a97cc06b76edd1097635140d0fffdbd9627e3607094aeb83e86d1549de09c1"
+ ]
+}

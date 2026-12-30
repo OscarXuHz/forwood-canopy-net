@@ -1,0 +1,317 @@
+{
+ "confirmation": {
+  "better": true,
+  "gain_mm": 0.2571589223330548,
+  "levels": 912,
+  "levels_by_source": {
+   "FI": 732,
+   "NO": 144,
+   "SE": 36
+  },
+  "parent_rmse_mm": 8.662712362435526,
+  "trees": 48,
+  "trial_rmse_mm": 8.405553440102471
+ },
+ "confirmation_record": "11ccdab007479b38d283b477694efa300f6b1ba5be5dc026a6163a9e417c2cba",
+ "implementation_frozen": "fa8ee3d4e88d5407d29666f6ca70f95ee99e0b81706a5c40b92c665987e3a0e3",
+ "independent_runs": {
+  "byte_comparison": "identical",
+  "candidate": "09d8359c3db790540fb9ba5d6a4af861f7cea7b0980e9b6f98d31587a4ba4a21",
+  "changed_stem_rows": {
+   "FI": 1142,
+   "NO": 190,
+   "SE": 207
+  },
+  "grid_sha256": "f27f5115509f8416fbe96e6ec7b8e96f2d36d52fcca74dfe19a906ef9b39bb9e",
+  "implementation": "25b51a780cdf84800f956c8c46c13bd49805514d8ec6ca9dd9193306cc338a17",
+  "independent_files": true,
+  "inventory": "fa109f330242307c239a92d6973648c433c74d27a331b56dac0a86cc4dab94d8",
+  "outer": {
+   "arrays": 8,
+   "bytes": 338147,
+   "files": 7,
+   "values": 48149
+  },
+  "parameters": "1acb75fa78f55063d949e0e24534ab975914ad1c4b14f018a2028cda589797af",
+  "parent": {
+   "byte_comparison": "identical",
+   "candidate": "2891445162c993f2d4a45f63f1b6db2d9ded7fbffceed1d276f271cfd88ceeb7",
+   "changed_stem_rows": {
+    "FI": 1233,
+    "NO": 193,
+    "SE": 212
+   },
+   "grid_sha256": "f27f5115509f8416fbe96e6ec7b8e96f2d36d52fcca74dfe19a906ef9b39bb9e",
+   "independent_files": true,
+   "inventory": "c0d28c6230e2d1bacdbfcb56391c4b11398a3ff5c79597607c5a0c20a95575dc",
+   "outer_including_parent_inventory": {
+    "arrays": 429,
+    "bytes": 959891,
+    "files": 133,
+    "values": 66045
+   },
+   "parent": {
+    "breakdown": {
+     "canopy_fusion_M29.zip": {
+      "arrays": 0,
+      "bytes": 26413,
+      "files": 1,
+      "values": 0
+     },
+     "checks": {
+      "arrays": 0,
+      "bytes": 34216,
+      "files": 2,
+      "values": 0
+     },
+     "core/FI": {
+      "arrays": 225,
+      "bytes": 3651556,
+      "files": 45,
+      "values": 450152
+     },
+     "core/LP": {
+      "arrays": 570,
+      "bytes": 19365606,
+      "files": 57,
+      "values": 4417926
+     },
+     "core/NO": {
+      "arrays": 147,
+      "bytes": 2554078,
+      "files": 7,
+      "values": 314806
+     },
+     "core/P": {
+      "arrays": 126,
+      "bytes": 704743,
+      "files": 7,
+      "values": 168492
+     },
+     "core/REPLICA.sha256": {
+      "arrays": 0,
+      "bytes": 81381,
+      "files": 1,
+      "values": 0
+     },
+     "core/SE": {
+      "arrays": 84,
+      "bytes": 950584,
+      "files": 12,
+      "values": 142940
+     },
+     "core/T": {
+      "arrays": 2091,
+      "bytes": 20548712,
+      "files": 129,
+      "values": 4968852
+     },
+     "core/TRAINED.sha256": {
+      "arrays": 0,
+      "bytes": 16981,
+      "files": 1,
+      "values": 0
+     },
+     "core/audit": {
+      "arrays": 0,
+      "bytes": 17035,
+      "files": 3,
+      "values": 0
+     },
+     "core/base": {
+      "arrays": 322,
+      "bytes": 174401,
+      "files": 67,
+      "values": 10542
+     },
+     "core/cache": {
+      "arrays": 189,
+      "bytes": 791320140,
+      "files": 189,
+      "values": 197823987
+     },
+     "core/calibration": {
+      "arrays": 75,
+      "bytes": 1104412,
+      "files": 27,
+      "values": 134916
+     },
+     "core/canopy_fusion_C8.zip": {
+      "arrays": 0,
+      "bytes": 26237,
+      "files": 1,
+      "values": 0
+     },
+     "core/features.json": {
+      "arrays": 0,
+      "bytes": 50709,
+      "files": 1,
+      "values": 0
+     },
+     "core/lib": {
+      "arrays": 0,
+      "bytes": 84408,
+      "files": 3,
+      "values": 0
+     },
+     "core/maps": {
+      "arrays": 2457,
+      "bytes": 89654900,
+      "files": 189,
+      "values": 11133436
+     },
+     "core/oof": {
+      "arrays": 250,
+      "bytes": 2397594,
+      "files": 25,
+      "values": 449720
+     },
+     "core/pcache": {
+      "arrays": 156,
+      "bytes": 275883684,
+      "files": 156,
+      "values": 68965929
+     },
+     "core/stack": {
+      "arrays": 829,
+      "bytes": 10861824,
+      "files": 65,
+      "values": 1621528
+     },
+     "fit.json": {
+      "arrays": 0,
+      "bytes": 355,
+      "files": 1,
+      "values": 0
+     },
+     "height_kernel.npy": {
+      "arrays": 1,
+      "bytes": 936,
+      "files": 1,
+      "values": 101
+     },
+     "members/s1s3": {
+      "arrays": 256,
+      "bytes": 171840,
+      "files": 64,
+      "values": 13672
+     },
+     "members/s2": {
+      "arrays": 256,
+      "bytes": 190808,
+      "files": 64,
+      "values": 15867
+     },
+     "members/whorl": {
+      "arrays": 384,
+      "bytes": 6222296,
+      "files": 64,
+      "values": 766299
+     },
+     "members/x2c": {
+      "arrays": 192,
+      "bytes": 87480,
+      "files": 64,
+      "values": 5127
+     },
+     "runtime/one": {
+      "arrays": 3405,
+      "bytes": 17024685,
+      "files": 62,
+      "values": 3504065
+     },
+     "runtime/se_v2": {
+      "arrays": 0,
+      "bytes": 133558,
+      "files": 13,
+      "values": 0
+     },
+     "runtime/w2fi": {
+      "arrays": 168,
+      "bytes": 1776344,
+      "files": 17,
+      "values": 402828
+     },
+     "runtime/x1fi": {
+      "arrays": 3886,
+      "bytes": 11472764,
+      "files": 53,
+      "values": 2537593
+     }
+    },
+    "byte_comparison": "identical",
+    "candidate": "eab825486157bf20b60f6bf870c1ae8f328994b7b7f8aee3b925935f630540a8",
+    "independent_files": true,
+    "inventory": "6a5c02180df78aedbf38a3402660d846e4fca2bab2d1281980bdf02379303c3f",
+    "totals": {
+     "arrays": 16069,
+     "bytes": 1256590680,
+     "files": 1391,
+     "values": 297848778
+    }
+   },
+   "tables": {
+    "branch_references.csv": {
+     "bytes": 63127,
+     "rows": 3157,
+     "sha256": "5484e1b9a3b9da3a577f5426468e0cdf6d5c842d8521d791db0fb5a9c4bf6f2a"
+    },
+    "stem_references.csv": {
+     "bytes": 43562,
+     "rows": 1709,
+     "sha256": "a36cbd150a6be2a9845a7ed30c0462cf186deb1190d8a56b7e990fed41f38e13"
+    }
+   },
+   "totals": {
+    "arrays": 16498,
+    "bytes": 1257550571,
+    "files": 1524,
+    "values": 297914823
+   },
+   "trees": {
+    "FI": 45,
+    "NO": 7,
+    "SE": 12
+   }
+  },
+  "replay": {
+   "changed": {
+    "FI": 1142,
+    "NO": 190,
+    "SE": 207
+   },
+   "coefficients": "c59d6a4135267203da96e2ad7e8f7e9d95e4b9204ab4fa108d3779e6fd7c52c7",
+   "feature_values": 46143,
+   "independent": "ebe4ec9193aad8272835ed89bda59392191b86903b0c6b1f65b2d82f53b670a4",
+   "levels": 1709
+  },
+  "tables": {
+   "branch_references.csv": {
+    "bytes": 63127,
+    "rows": 3157,
+    "sha256": "5484e1b9a3b9da3a577f5426468e0cdf6d5c842d8521d791db0fb5a9c4bf6f2a"
+   },
+   "stem_references.csv": {
+    "bytes": 43562,
+    "rows": 1709,
+    "sha256": "5452c4131d422d3353fc208cffa62c4ade573ae27664da469ac22691e62eb65f"
+   }
+  },
+  "totals": {
+   "arrays": 16506,
+   "bytes": 1257888718,
+   "files": 1531,
+   "values": 297962972
+  },
+  "training": "df7bf72f31ce2c732ee07204a85ff5005709bab7e5d5106891ee3a7ca9600617",
+  "trees": {
+   "FI": 45,
+   "NO": 7,
+   "SE": 12
+  }
+ },
+ "method": "25b51a780cdf84800f956c8c46c13bd49805514d8ec6ca9dd9193306cc338a17",
+ "parent_source": "1b17eacfa3ef79f0a081c3a425afc81d9adc634edfef01695fe9e0d47f4ad081",
+ "registration": "425a52e04eac762c8dd18de1799f989b8f2f0af65bfdc734ea901d12a1ca3a58",
+ "rule": "pooled_rmse_mm_strictly_lower_fixed_whorls"
+}

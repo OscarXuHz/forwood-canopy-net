@@ -1,0 +1,22 @@
+{
+ "dataset": "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461",
+ "fit": {
+  "meta": {
+   "features": "08023d5ee3e63b867a2e3376da1368b0587b7eaa4220dbe5bec3bdfc9c498c2b",
+   "groups": 27,
+   "trees": {
+    "FI": 131,
+    "NO": 33,
+    "SE": 25
+   }
+  },
+  "model": "c59d6a4135267203da96e2ad7e8f7e9d95e4b9204ab4fa108d3779e6fd7c52c7",
+  "points": "04c5fde73cb91d83be1952c06fce4b02d132823c1c370195c27856ab73bb2065",
+  "refs": "4dd8d8a303afd3ffab2b50151503d138dbf01566cc87f75c857621db2d63c8e7",
+  "train": "90357886750e8ce626a8a86be12cf7a7fa389acec438752136e23593a9da30bb"
+ },
+ "implementation": "25b51a780cdf84800f956c8c46c13bd49805514d8ec6ca9dd9193306cc338a17",
+ "parameters": "1acb75fa78f55063d949e0e24534ab975914ad1c4b14f018a2028cda589797af",
+ "reference": "7736748d16940ea26afe97c8be14ce6db69a4a4d36459f39fc2f8cba1d49e349",
+ "seed": 5611
+}

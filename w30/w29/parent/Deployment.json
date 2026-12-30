@@ -1,0 +1,145 @@
+{
+  "components": {
+    "C v2": {
+      "deployment": "Regenerate the height kernel. Use fixed regional corrections and the original decimal boundary.",
+      "files": {
+        "c_v2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "c_v2/final_fit.json": "61949c11404b10139d8f63034c621d4bb28ff6705a74a0ace67f9d3d77e73c1a",
+        "c_v2/no_axis.py": "44ebfd780717679f8c821b62f65ab663ac89669a22b949a762dba7a834f45027",
+        "c_v2/no_final_fit.json": "54d509e156d8b2e609f5ff824d4ac0ddeeeda3a73046a7280eece16538d2414c",
+        "c_v2/no_ring.py": "e38ab433e3ae9a378b56e64078ec0e6ed38adaadd5c2534a365cadd55f988a8f",
+        "c_v2/predict.py": "42fee335b075776f6bd3c3773487462fa7a4bd3f0f9b4f87a2bd2b9630663031",
+        "c_v2/signal.py": "95ee80e380c9ca3aae1f3aeb330550d43038b59d627b9b93ffefcc50b04d9766",
+        "c_v2/track.py": "551bdd4b71d7e597dcfeb56d366c9f26434a0364aa708d1871e3cc25d05411cc",
+        "phase_kernel.py": "7bcd3682902b7715787a59ba944737e12958bb3d992728a5f91d86951287a094"
+      },
+      "historical_algorithm": {
+        "no_axis": "402765e39146cc3423697e8a1e3def81c23a74d998a654987b52d51b2651fd0e",
+        "no_fit": "6ea98c66407b7ff155143afe8bd058a6c92acd5b62200e77c98294c966f1fef1",
+        "no_ring": "aab273f9c7ed49b5b4545e5758372bbe2f371d368e6e5ae8beb767c9132333c6",
+        "no_test": "f4937ea4e5c518d2806cb0a00aef4508bed89ec4266d77840c4a7b04c4eda677",
+        "predict_test": "17b6aa97b9af3c1bda70f182b1a16ec87c141ff2a922988569cfad5abfa7ec7c",
+        "stack": "3f230c2d624a62eade19b71452dcc89c896207153ecf2da2319a172228b7cee8",
+        "track": "01fb7265137507990f8e2c7d982c1f93cd2714ada7a76bd9c10e30cd751e9993"
+      },
+      "historical_table_sha256_for_equality_only": "7d8880e2b7e796582a848b6e3e2cd767d0337dd5457b59746c891a8841bdef8b"
+    },
+    "M29": {
+      "deployment": "Combine complete profiles on a common grid. Keep one whorl decision per source.",
+      "files": {
+        "compare_runs.py": "81f26148ef3aca547af875d440b998fb98bea8b9a01a1e194a6ef6ce0cad7658",
+        "fuse.py": "096d1d95e63c8f934beee9fb97ea485b707591100060b8b0a5954464afcbec8e",
+        "inventory.py": "785d7e0e960c73439b225eceff9bcb29788fcd271dc75a800d05257167b32e5a",
+        "members.py": "dc389c118ed678e95893bffe935b021d9d2310d71c74402bff5bdf2f608e911f",
+        "reproduce.sh": "3ef157f2dd5d0b2a1e01b0e20b5446b95b33db8d23bbd37c5d2ff8125422f98f"
+      }
+    },
+    "S1": {
+      "archive": "83b31ce222d3921770ec22a20aba811181c10998b586f864f1f191004410de7b",
+      "archive_manifest": "9f4797e2a82469c428411eea91adcf1f5a7f5425a1a1d50049ee022da4fadcae",
+      "deployment": "Reconstruct fold-specific profiles and average all five using math.fsum.",
+      "files": {
+        "native/one/calibration.json": "7ea15fc0f117cb61536a7e90132d940b1996747a9b104380c7a464b44f212fd5",
+        "native/one/s1_runtime.py": "e280768fc2a3ba50a8f40a25f69afce109c209e87744c408badd700ec060ab13",
+        "native/one/stem_ports/s1_plan.json": "c981b0860cfa61f1c91cc0cad32a645ffe8c8dd1270d6eef25871e30ea745817"
+      }
+    },
+    "S2": {
+      "archive": "7ced0a4aea355c3a3ab2fc6a0957322b862bedda22269aee9e2a261e835c1d63",
+      "deployment": "Average three networks per fold before projection. Average the five full profiles before grid alignment.",
+      "files": {
+        "s2stage/_network.py": "3ac7bddd92a77f5213394b28009d3b402f384b5a7e57be5ceb4dcbdc30b43fbb",
+        "s2stage/_polar.py": "ff354c7bd610ae61efa4228015ea5a81f211a8c3baaeb059e39d629d7226ceeb",
+        "s2stage/api.py": "05010448d1c8a164f4401af4e54cfc6095fd5eb2e11f310c5a1e7048761e63cf",
+        "s2stage/receipts.json": "f97d0320ace7f1118d45655916efd29fea2dbd086576d82c3fd9c697ff04ea38"
+      }
+    },
+    "S3": {
+      "deployment": "Use the original common grid, counts and cylinder trace with the stored coefficient means.",
+      "files": {
+        "s3_stem/__init__.py": "aabe024204897abf43f7deeb6d2f5effba5b60223e48c87f7ccc7afe46ca3875",
+        "s3_stem/deployment.json": "95e3ab8fd94b4b55fc06f3367ef2859a2b82effc34e5809378c335896c07805a",
+        "s3_stem/joint_s3.py": "014ab413fe2974aaf1201ba26c70c4e1a5d242f8f53a9581c8336fead1c32d5d"
+      }
+    },
+    "V2": {
+      "deployment": "Correct the raw Swedish X probabilities, then decode once.",
+      "files": {
+        "native/se_v2/__init__.py": "ccaf31639e9517d2f63044fe34e9f84c1692f519e205b23c4ed1a83c4af63b7a",
+        "native/se_v2/directions.py": "fcfc5704e44aa1fa18c2d4906f89b9b39884627b447597c92240878664665368",
+        "native/se_v2/interface.py": "c955c79d4ed67c932c82793a83c4ae7ed593451e8a53b47c5a43f9a31ec48cbc",
+        "native/se_v2/parameters.json": "b863b4531aeb4f00c618c09f4fd01c0a4ac27e26fa885eaa6478550f179f8937"
+      },
+      "portable_manifest": "644da2702c6ab06014fc0fba191d751286f54fb2c71a8356295af88c278836fc"
+    },
+    "W2": {
+      "deployment": "Apply all three frozen Finnish networks and the five-panel calibration. Decode the four-way probability mean once.",
+      "files": {
+        "native/w2fi/__init__.py": "be20358c2b0e04512bcedb73cffa48edfef29935995cee557ad0fe7ec59c1dac",
+        "native/w2fi/config.json": "a6af3df7b23736a575976afec3fdd8416233796a8510325767fce7e80d81309b",
+        "native/w2fi/full_T/122824/T.npz": "39830a3f9fe3e7a359b97ca56d695f882392fc226f826374ad9ae37f39c82d05",
+        "native/w2fi/full_T/122825/T.npz": "f3f0af6599f720c89744bd4e596551ae9e2ef782f5b3159669a1cfdd44e9d185",
+        "native/w2fi/full_T/122826/T.npz": "4cd27af71be5c9348353cf2ed5068bc8f852c5d6c48bea6f00eeab702514c1b9"
+      },
+      "runtime_manifest": "8fc1b6f90c423978e91aaa3b1074f1dec97e56109a2b91a41973024dfecfed9f"
+    },
+    "X1": {
+      "deployment": "Use only L, P and Whorl1. Materialize the shared parameters from this core and this run.",
+      "files": {
+        "native/x1fi/__init__.py": "aa15e2dce13b40e0c068fab2a5711b58f569de8162f6920abe9cc9da3c9e1c0b",
+        "x1_reuse.json": "4bf178dbca3521a4e302b71f1097d547bd3c57e65118e203d824416d2eb8e710"
+      },
+      "runtime_manifest": "3ccdf71b4bc7cea27fa8028782e2c3de1f9302124cab74e39041e24894355caf"
+    },
+    "X2": {
+      "deployment": "Correct eligible Finnish rows with unmodified Whorl1 signals. Preserve D elsewhere.",
+      "files": {
+        "x2_assets/deployment.json": "6d2118c3006a8419f8ed44a995be8a8870f76f4cc1f3180cc2b63f170a2883eb",
+        "x2_assets/x2.py": "6d1461685ec8b860af366ce66b0a6a3b70f560923a7273e5049d18588124b116",
+        "x2_deploy.py": "accbfabe4aa37cf9a73c63af9086dd009ca4d2e4dc6c88a5b16cc2a48a64f56b"
+      }
+    },
+    "core": {
+      "deployment": "Run the original C8 pipeline. Use the entire D table and all Norwegian BD rows.",
+      "files": {
+        "core/IMPLEMENTATION.sha256": "7ec1d4d2e90979e5e4ec2610aa56f532d238f2806eccef2f4aa2c2e6f7aaf589",
+        "core/assemble.py": "eb0ea2000d0c9fd485d4c9091fd6b541ce8ba8cf2c574e8f085a6f752c6fe310",
+        "core/reproduce.sh": "f1090fa65c27fab0052175467a42f69ac8b7e1356b324da77265320acafbf0b5",
+        "core/verify.py": "b4e769b145409131c72a428a7a8edcb126dc461a1b5c0dc6b65d9f54c8d5764e"
+      },
+      "prediction": "249dd095476d7ff2af66923249005e6136eeedc5e56119c839d65a48075ceb54",
+      "source": "352e2c852d5722a3d32a714a9c3523ab9f987dffd62d5014c537089967df923b"
+    }
+  },
+  "decimal_places": 7,
+  "decision": "72900b7c69479089b6895d13de9aa18478ba0b595cbadd9da579e082e1416789",
+  "decision_time": "2026-12-29T08:13:17.411286+08:00",
+  "implementation": "8777d8a1ef63cd2f1e66a5d98515dcd89ca0df4be94e6104e6da4dd81e6ad8ef",
+  "official_archive": "e31b324172cc3125f0456c6a0668b00b2cf1681112a5a0c62cb9dd5292b2f461",
+  "reduction": "math.fsum",
+  "release": "Canopy Fusion M29",
+  "scope": "Fixed deployment from the single M29 decision.",
+  "stem_coefficients": [
+    0.5,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+  ],
+  "stem_order": [
+    "D",
+    "S1",
+    "S2",
+    "S3",
+    "X2",
+    "C v2"
+  ],
+  "unit": "metres",
+  "weights_file": "546ae9651fb485073e800cb8adc64768dd01077ca1e1a8dcab10de2fdb08cb3a",
+  "whorl": {
+    "FI": "W2",
+    "NO": "BD",
+    "SE": "V2"
+  }
+}
